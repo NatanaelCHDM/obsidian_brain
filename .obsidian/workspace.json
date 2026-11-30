@@ -1,0 +1,325 @@
+{
+  "main": {
+    "id": "0417e76529bb9b08",
+    "type": "split",
+    "children": [
+      {
+        "id": "7b71f4515a7a67d3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4e433222340646ec",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Vue graphique"
+            }
+          },
+          {
+            "id": "d86a62497c268a93",
+            "type": "leaf",
+            "state": {
+              "type": "graph-insight-view",
+              "state": {
+                "version": 1,
+                "hardQuery": "",
+                "appearance": {
+                  "version": 1,
+                  "mode": "modern",
+                  "panel": {
+                    "channels": {
+                      "size": "links-out",
+                      "color": "cluster",
+                      "glow": "file-size"
+                    },
+                    "colorPreset": "galaxy",
+                    "nodeStyle": "glow",
+                    "overlays": {
+                      "orphans": false,
+                      "deadEnds": false,
+                      "broken": false
+                    },
+                    "showBubbles": false,
+                    "showTimeline": false,
+                    "showTrail": false,
+                    "labels": {
+                      "hoverOnly": false,
+                      "hubs": 8,
+                      "fadeMs": 200,
+                      "rank": "degree",
+                      "show": true,
+                      "fontSize": 11,
+                      "zoomThreshold": 1.53,
+                      "maxCount": 140,
+                      "scaleWithZoom": true
+                    },
+                    "edges": {
+                      "show": true,
+                      "width": 2,
+                      "opacity": 1,
+                      "curvature": 0.18
+                    },
+                    "glowIntensity": 1,
+                    "folders": {
+                      "enabled": true,
+                      "level": "top",
+                      "overrides": {}
+                    },
+                    "nodeScale": 1.55,
+                    "view3d": {
+                      "enabled": true,
+                      "depthSource": "physics",
+                      "focal": 900
+                    }
+                  }
+                },
+                "camera": {
+                  "viewport": {
+                    "centerX": 0,
+                    "centerY": 0,
+                    "scale": 1,
+                    "referenceScale": 1
+                  },
+                  "camera3d": {
+                    "position": {
+                      "x": 0,
+                      "y": 0,
+                      "z": -1182.5374946594238
+                    },
+                    "pivot": {
+                      "x": 0,
+                      "y": 0,
+                      "z": 0
+                    },
+                    "yaw": 0,
+                    "pitch": 0
+                  }
+                },
+                "overview": true
+              },
+              "icon": "git-fork",
+              "title": "Advanced Graph View"
+            }
+          },
+          {
+            "id": "a34598222a1f62ca",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Sans titre 3.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Sans titre 3"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "050d5590188cb072",
+    "type": "split",
+    "children": [
+      {
+        "id": "1e0d874b78878fc1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b1e7b846d6242f1f",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorateur de fichiers"
+            }
+          },
+          {
+            "id": "371c65ca74193155",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Rechercher"
+            }
+          },
+          {
+            "id": "0edba36dd5a2a473",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 267
+  },
+  "right": {
+    "id": "acd4502359a954db",
+    "type": "split",
+    "children": [
+      {
+        "id": "9abfadcb3f44d50e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7bbcb5a9ae017e91",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "4CAD Group/Starter Pack.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Starter Pack"
+            }
+          },
+          {
+            "id": "8ebf423487ddf1c5",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "4CAD Group/Starter Pack.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Starter Pack"
+            }
+          },
+          {
+            "id": "e287e5045cf2f0e6",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "52a47183a6ab5ef8",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "4CAD Group/Starter Pack.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Starter Pack"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "graph:Ouvrir la vue graphique": false,
+      "graph-insight:Ouvrir Advanced Graph View": false,
+      "canvas:Créer un nouveau canvas": false,
+      "bases:Créer une nouvelle base": false,
+      "switcher:Ouvrir le sélecteur rapide": false,
+      "daily-notes:Ouvrir la note quotidienne": false,
+      "templates:Insérer le modèle": false,
+      "command-palette:Ouvrir la palette de commandes": false
+    }
+  },
+  "active": "a34598222a1f62ca",
+  "lastOpenFiles": [
+    "CESI/Formations/CESI architecture logicielle/CESI architecture logicielle.md",
+    "CESI/Formations/CESI architecture logicielle/CESI Architecture Logicielle.xmind",
+    "CESI/Atlas.xmind",
+    "Sans titre 2.md",
+    "Sans titre 1.md",
+    "Sans titre 3.md",
+    "Sans titre.md",
+    "CESI/vol 1.xmind",
+    "CESI/Formations/CESI pilotage Tableau de Bord/CESI pilotage tableau de bord.md",
+    "CESI/Formations/CESI architecture logicielle/Pasted image 20261126094946.png",
+    "CESI/Formations/CESI architecture logicielle/Pasted image 20261126095011.png",
+    "CESI/Formations/CESI architecture logicielle/cours_1-2026-11-26-0952.excalidraw",
+    "CESI/Formations/helloo.md",
+    "CESI/Administration/CESI.md",
+    "CESI/Formations/hello.md",
+    "CESI/Formations/mémo prises de notes xmind.md",
+    "CESI/Formations/CESI anglais/CESI anglais.md",
+    "datas/Isaac Nowill/Méthode/Projet/gestion projet.md",
+    "CESI/Formations/Glossaire.md",
+    "datas/Thaddeus Billington/new-school.md",
+    "datas/Thaddeus Billington/thaddheus_nexus.md",
+    "datas/Bienvenu.md",
+    "datas/Rory Mallory/rory nexus.md",
+    "datas/Rory Mallory/jsp/axis-andrade_perreira_dylan-conseil_dicipline.md",
+    "datas/Rory Mallory/jsp/scope-analogies.ag.md",
+    "datas/Rory Mallory/jsp/2026-04-20 - sms.md",
+    "datas/Rory Mallory/jsp",
+    "datas/Rory Mallory/jsp/test_anglanna.md",
+    "CESI/Formations/CESI cours_1/Drawing 2026-11-26 09.50.25.excalidraw.md",
+    "CESI/Formations/CESI architecture logicielle",
+    "CESI/Formations/CESI pilotage Tableau de Bord/approche cybernetique.md",
+    "CESI/Formations/CESI pilotage Tableau de Bord",
+    "CESI/Formations/CESI anglais",
+    "Scenario/scenario-sommaire.md",
+    "Scenario/Cours 1/9. Ce que le personnage veut, ce dont il a besoin (Want and Need).md",
+    "Scenario/Cours 3",
+    "Scenario/Cours 2",
+    "pieces jointes/gallery/creations/almanach-pen/main-yellowstone-2.png",
+    "datas/Johnny Blaze/Rapports/rapport-DVC-script/to_clean/Pasted image 20260304133050.png",
+    "Pasted image 20260202093321.png",
+    "P6-4CAD-IOT/p6-administration/att-politics-img/Pasted image 20251017152637.png",
+    "P6-4CAD-IOT/p6-administration/att-politics-img/Pasted image 20251009142403.png",
+    "P6-4CAD-IOT/p6-administration/p6-reunions/P6.canvas",
+    "P6-4CAD-IOT/p6-production/projet-LMA1-script/LMA1-attachments/att-projects/LMA-assets/LMA-schemas/LMA-wireframes-ui-mc.png",
+    "P6-4CAD-IOT/p6-production/projet-LMA1-script/LMA1-attachments/att-projects/LMA-assets/LMA-schemas/sketchs/LMA-modele-twx-sketch1.png",
+    "P6-4CAD-IOT/p6-production/projet-LMA1-script/LMA1-attachments/att-projects/LMA-assets/LMA-schemas/LMA-modele-twx.png",
+    "To Clean/Sans titre.canvas",
+    "4CAD Group/Politics/Intégration/Sans titre.canvas",
+    "4CAD Group/Attachements/Sans titre.canvas"
+  ]
+}
