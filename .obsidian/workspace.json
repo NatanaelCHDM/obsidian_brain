@@ -99,8 +99,8 @@
                 },
                 "overview": true
               },
-              "icon": "git-fork",
-              "title": "Advanced Graph View"
+              "icon": "lucide-ghost",
+              "title": "graph-insight-view"
             }
           },
           {
@@ -109,12 +109,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Sans titre 3.md",
+                "file": "CESI/Formations/Projets.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Sans titre 3"
+              "title": "Projets"
             }
           }
         ],
@@ -259,33 +259,44 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "obsidian-excalidraw-plugin:New drawing": false,
       "graph:Ouvrir la vue graphique": false,
-      "graph-insight:Ouvrir Advanced Graph View": false,
       "canvas:Créer un nouveau canvas": false,
       "bases:Créer une nouvelle base": false,
       "switcher:Ouvrir le sélecteur rapide": false,
       "daily-notes:Ouvrir la note quotidienne": false,
       "templates:Insérer le modèle": false,
-      "command-palette:Ouvrir la palette de commandes": false
+      "command-palette:Ouvrir la palette de commandes": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "graph-insight:Ouvrir Advanced Graph View": false
     }
   },
   "active": "a34598222a1f62ca",
   "lastOpenFiles": [
+    "CESI/Administration/CESI.md",
+    "CESI/Formations/Projets.md",
+    "CESI/Prise de notes.xmind",
+    "CESI/AUDIT.xmind",
+    "CESI/Test de la sécurité du système.xmind",
+    "datas/Icarus Greyson/sources.md",
+    "datas/Johnny Blaze/projet Les Chroniques du Marcheur/Freemaker-atlas.md",
+    "datas/Rory Mallory/datas.md",
+    "datas/Isaac Nowill/muscu.md",
+    "Sans titre.md",
+    "README.md",
+    "datas/Johnny Blaze/projet Les Chroniques du Marcheur/Projet - Les Chroniques du Marcheur.md",
+    "datas/Johnny Blaze/projet Les Chroniques du Marcheur",
+    "datas/Johnny Blaze/projet KRESUS/Projet - Kresus.md",
+    "datas/Johnny Blaze/projet KRESUS",
+    "CESI/Atlas.xmind",
+    "datas/Icarus Greyson/MindMap",
     "CESI/Formations/CESI architecture logicielle/CESI architecture logicielle.md",
     "CESI/Formations/CESI architecture logicielle/CESI Architecture Logicielle.xmind",
-    "CESI/Atlas.xmind",
-    "Sans titre 2.md",
-    "Sans titre 1.md",
-    "Sans titre 3.md",
-    "Sans titre.md",
     "CESI/vol 1.xmind",
     "CESI/Formations/CESI pilotage Tableau de Bord/CESI pilotage tableau de bord.md",
     "CESI/Formations/CESI architecture logicielle/Pasted image 20261126094946.png",
     "CESI/Formations/CESI architecture logicielle/Pasted image 20261126095011.png",
     "CESI/Formations/CESI architecture logicielle/cours_1-2026-11-26-0952.excalidraw",
     "CESI/Formations/helloo.md",
-    "CESI/Administration/CESI.md",
     "CESI/Formations/hello.md",
     "CESI/Formations/mémo prises de notes xmind.md",
     "CESI/Formations/CESI anglais/CESI anglais.md",
@@ -298,17 +309,7 @@
     "datas/Rory Mallory/jsp/axis-andrade_perreira_dylan-conseil_dicipline.md",
     "datas/Rory Mallory/jsp/scope-analogies.ag.md",
     "datas/Rory Mallory/jsp/2026-04-20 - sms.md",
-    "datas/Rory Mallory/jsp",
     "datas/Rory Mallory/jsp/test_anglanna.md",
-    "CESI/Formations/CESI cours_1/Drawing 2026-11-26 09.50.25.excalidraw.md",
-    "CESI/Formations/CESI architecture logicielle",
-    "CESI/Formations/CESI pilotage Tableau de Bord/approche cybernetique.md",
-    "CESI/Formations/CESI pilotage Tableau de Bord",
-    "CESI/Formations/CESI anglais",
-    "Scenario/scenario-sommaire.md",
-    "Scenario/Cours 1/9. Ce que le personnage veut, ce dont il a besoin (Want and Need).md",
-    "Scenario/Cours 3",
-    "Scenario/Cours 2",
     "pieces jointes/gallery/creations/almanach-pen/main-yellowstone-2.png",
     "datas/Johnny Blaze/Rapports/rapport-DVC-script/to_clean/Pasted image 20260304133050.png",
     "Pasted image 20260202093321.png",
