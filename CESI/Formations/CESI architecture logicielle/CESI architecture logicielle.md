@@ -8,7 +8,9 @@ https://excalidraw.com/
 
 Contenu du Cours :
 https://byte-layers.com/fr/bits/program-architectures/step-1?stack=intro-informatique
+https://byte-layers.com/fr/labs/hopla-microservices/01-files-et-evenements-rabbitmq
 
+http://127.0.0.1:28721/#/
 
 [[cours_1-2026-11-26-0952.excalidraw]]
 # Introduction
