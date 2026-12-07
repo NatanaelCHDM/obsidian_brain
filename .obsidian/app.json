@@ -1,5 +1,8 @@
 {
   "alwaysUpdateLinks": true,
   "showUnsupportedFiles": true,
-  "readableLineLength": false
+  "readableLineLength": true,
+  "showLineNumber": false,
+  "rightToLeft": false,
+  "strictLineBreaks": false
 }

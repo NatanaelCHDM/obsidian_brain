@@ -1,7 +1,9 @@
 {
-  "cssTheme": "",
+  "cssTheme": "Obsidian gruvbox",
   "theme": "moonstone",
   "accentColor": "#6b60be",
   "interfaceFontFamily": "Bodoni MT",
-  "showRibbon": true
+  "showRibbon": true,
+  "showViewHeader": true,
+  "nativeMenus": false
 }

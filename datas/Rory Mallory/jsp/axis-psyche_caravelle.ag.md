@@ -5,10 +5,9 @@ Source:
 Sujet:
 Type:
 Localisation:
-Objectif: 
+Objectif:
 Organisation:
 Tags:
-
 ---
 
 soit tu fuis

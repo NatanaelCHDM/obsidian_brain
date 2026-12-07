@@ -1,6 +1,19 @@
 12/01/2026
 
 
+
+
+Source : https://www.youtube.com/watch?v=RznrLxWx4X0
+
+1. Accepter l'imperfection
+2. Choisissez votre modèle (Une méthode = une introduction)
+3. 
+
+
+
+
+
+
 Wallpaper site :
 - https://wallpapercat.com/outer-wilds-wallpapers
 Méthode pour le dossier technique

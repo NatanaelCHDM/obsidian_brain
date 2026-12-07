@@ -5,9 +5,8 @@ Source:
 Sujet:
 Type:
 Localisation:
-Objectif: 
+Objectif:
 Tags:
-
 ---
 
 - you're not chasing validation, you're chasing greatness

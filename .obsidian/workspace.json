@@ -107,10 +107,14 @@
             "id": "a34598222a1f62ca",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Vue graphique"
+              "type": "markdown",
+              "state": {
+                "file": "4CAD/4CAD Group/Hebdomadaires.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Hebdomadaires"
             }
           }
         ],
@@ -173,7 +177,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 267
+    "width": 200
   },
   "right": {
     "id": "acd4502359a954db",
@@ -268,6 +272,15 @@
   },
   "active": "a34598222a1f62ca",
   "lastOpenFiles": [
+    "4CAD/A ranger/alimentation.md",
+    "4CAD/A ranger/Installation.md",
+    "4CAD/4CAD Group/Compétences/outils-nexus.md",
+    "4CAD/4CAD Group/Compétences/glossaire-nexus.md",
+    "4CAD/4CAD Group/Hebdomadaires.md",
+    "4CAD/4CAD Group/Compétences/Caude Code PRO.md",
+    "4CAD/4CAD Group/Compétences/Sans titre.md",
+    "datas/Isaac Nowill/Méthode/Gestion/obsidian.md",
+    "4CAD/veille-tech serveur mcp.md",
     "4CAD/4CAD Group/Projets/projet-TWX (init)/developpement/doc-installation.md",
     "4CAD/4CAD Group/Projets/projet-TWX (init)/developpement/BACKNOTES_SEMAINE_48.md",
     "4CAD/4CAD Group/Projets/projet-TWX (init)/developpement/axis-thingworx_ex2.md",
@@ -291,18 +304,9 @@
     "4CAD/4CAD Group/Projets/projet-IA/NoteBookLM.md",
     "4CAD/4CAD Group/Projets/projet-IA/agents_ia.md",
     "4CAD/4CAD Group/Projets/projet-IA",
-    "4CAD/4CAD Group/Projets/projet-ALM/LMA1-livrable/LMA-restitution/LMA1-reunion_restitution.jb.md",
-    "4CAD/4CAD Group/Projets/projet-ALM/LMA1-livrable/LMA-restitution/LMA1-powerpoint.jb.md",
-    "4CAD/4CAD Group/Projets/projet-ALM/LMA1-livrable/LMA-restitution/LMA1-oral_text.jb.md",
-    "4CAD/4CAD Group/Projets/projet-ALM/LMA1-livrable/LMA-documentation/LMA1-doctechnique.jb.md",
-    "4CAD/4CAD Group/Projets/projet-ALM/LMA1-livrable/LMA1-livrable.jb.md",
     "4CAD/4CAD Group/Projets/projet-ALM/LMA1-livrable/LMA-restitution",
     "4CAD/4CAD Group/Projets/projet-ALM/LMA1-livrable/LMA-documentation",
-    "4CAD/4CAD Group/Projets/projet-ALM/LMA1-livrable/ALM_restitution.tb.md",
     "4CAD/4CAD Group/Projets/projet-ALM/LMA1-livrable",
-    "4CAD/4CAD Group/Projets/projet-ALM/LMA1-conception/LMA-suivi/LMA1-descriptioncomplete.jb.md",
-    "4CAD/4CAD Group/Projets/projet-ALM/LMA1-conception/LMA-suivi/LMA1-backnotes.jb.md",
-    "4CAD/4CAD Group/Projets/projet-ALM/LMA1-conception/LMA-cadrage/LMA1-notes_cadrage.jb.md",
     "4CAD/4CAD Group/Projets/projet-ALM/LMA1-conception/LMA-suivi",
     "4CAD/4CAD Group/Projets/projet-ALM/LMA1-attachments/att-projects/LMA-assets/LMA-schemas/sketchs/LMA-wireframes-ui.png",
     "4CAD/4CAD Group/Projets/projet-ALM/LMA1-attachments/att-projects/LMA-assets/LMA-schemas/sketchs/LMA-wireframes-ui-sketch1.png",
