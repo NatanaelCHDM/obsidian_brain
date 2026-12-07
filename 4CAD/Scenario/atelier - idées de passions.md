@@ -1,0 +1,23 @@
+
+- artistique
+	- dessin
+	- écriture
+	- sculture
+	- construction
+	- cuisine
+- sujets
+	- lecture
+	- films
+	- aviation
+	- repas
+- performant
+	- sport
+		- course
+		- rugby
+		- tir à l'arc
+		- escalade
+	- jeux vidéos
+- technique
+	- ordinateurs
+	- mecanique
+	- architecture
