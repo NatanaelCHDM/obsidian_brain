@@ -1,0 +1,201 @@
+{
+  "stories": [
+    {
+      "id": "mxerceun6g29w5",
+      "name": "Single Story",
+      "created": "2026-12-08T13:51:22.415Z",
+      "description": "Auto-created for One Story Mode"
+    }
+  ],
+  "inkPresets": [],
+  "inkScaleWithMap": true,
+  "inkTextFont": "serif",
+  "activeStoryId": "mxerceun6g29w5",
+  "galleryUploadFolder": "StorytellerSuite/GalleryUploads",
+  "galleryData": {
+    "images": []
+  },
+  "galleryWatchFolder": "",
+  "galleryScopeMode": "vault",
+  "gallerySharedStoryIds": [],
+  "groups": [],
+  "showTutorial": true,
+  "hasCompletedOnboarding": true,
+  "lastSeenReleaseNotesVersion": "2.0.1",
+  "language": "fr",
+  "enableCustomEntityFolders": false,
+  "storyRootFolderTemplate": "",
+  "characterFolderPath": "StorytellerSuite/Templates/Characters",
+  "locationFolderPath": "StorytellerSuite/Templates/Locations",
+  "eventFolderPath": "StorytellerSuite/Templates/Events",
+  "itemFolderPath": "StorytellerSuite/Templates/Items",
+  "referenceFolderPath": "StorytellerSuite/Templates/References",
+  "chapterFolderPath": "StorytellerSuite/Templates/Chapters",
+  "sceneFolderPath": "StorytellerSuite/Templates/Scenes",
+  "mapFolderPath": "",
+  "hiddenModalFields": {},
+  "sectionFieldsInFrontmatter": {},
+  "sectionFieldsReleasedToBody": {},
+  "groupFolderPath": "",
+  "compendiumFolderPath": "",
+  "bookFolderPath": "",
+  "sessionsFolderPath": "",
+  "eraFolderPath": "",
+  "trackFolderPath": "",
+  "branchFolderPath": "",
+  "enableOneStoryMode": true,
+  "oneStoryBaseFolder": "datas/Jackson Walker/Les Chroniques du Marcheur/Vol.001 - Les Bas Fonds",
+  "defaultTimelineGroupMode": "location",
+  "defaultTimelineZoomPreset": "none",
+  "defaultTimelineStack": true,
+  "defaultTimelineDensity": 50,
+  "showTimelineLegend": true,
+  "ganttShowProgressBars": true,
+  "ganttDefaultDuration": 1,
+  "ganttArrowStyle": "solid",
+  "allowRemoteImages": true,
+  "sanitizedSeedData": false,
+  "enableFrontmatterMarkers": false,
+  "locationPinsOpenMap": false,
+  "mapViewStates": {},
+  "customFieldsMode": "flatten",
+  "relationshipsMigrated": true,
+  "bidirectionalLinksBackfilled": true,
+  "bidirectionalLinksBackfilledVersion": "2.0.1",
+  "staleEntityRefsPrunedVersion": "2.0.1",
+  "entityTypeBackfilledVersion": "2.0.1",
+  "timelineWatchProperty": "timeline-date",
+  "timelineWatchTag": "timeline",
+  "timelineIconProperty": "icon",
+  "timelineIconColorProperty": "",
+  "timelineShowIcons": true,
+  "timelineUseCoverImage": true,
+  "iconPickerRecent": [],
+  "timelineForks": [],
+  "causalityLinks": [],
+  "timelineConflicts": [],
+  "timelineEras": [],
+  "timelineTracks": [],
+  "timelineEntitiesInNotes": true,
+  "timelineMigrationDeferred": false,
+  "enableAdvancedTimeline": false,
+  "autoDetectConflicts": true,
+  "analyticsEnabled": false,
+  "writingSessions": [
+    {
+      "id": "writing-1796738077272-lc2btv",
+      "startTime": "2026-12-08T13:54:37.272Z",
+      "endTime": "2026-12-08T13:56:27.764Z",
+      "wordsWritten": 55,
+      "filesEdited": [
+        "CESI/Administration/CESI.md"
+      ]
+    },
+    {
+      "id": "writing-1796738208955-q0yezg",
+      "startTime": "2026-12-08T13:56:48.955Z",
+      "endTime": "2026-12-08T13:56:54.111Z",
+      "wordsWritten": 5,
+      "filesEdited": [
+        "CESI/Administration/CESI.md"
+      ]
+    },
+    {
+      "id": "writing-1796738214931-wgq35f",
+      "startTime": "2026-12-08T13:56:54.931Z",
+      "endTime": "2026-12-08T13:57:06.605Z",
+      "wordsWritten": 357
+    },
+    {
+      "id": "writing-1796738226677-pyc5ks",
+      "startTime": "2026-12-08T13:57:06.677Z",
+      "endTime": "2026-12-08T13:57:44.354Z",
+      "wordsWritten": 0
+    },
+    {
+      "id": "writing-1796738264487-9vm6q5",
+      "startTime": "2026-12-08T13:57:44.487Z",
+      "endTime": "2026-12-08T13:59:04.752Z",
+      "wordsWritten": 16,
+      "filesEdited": [
+        "CESI/Administration/CESI.md"
+      ]
+    },
+    {
+      "id": "writing-1796739462574-s9mkd5",
+      "startTime": "2026-12-08T14:17:42.574Z",
+      "endTime": "2026-12-08T14:17:58.854Z",
+      "wordsWritten": 1,
+      "filesEdited": [
+        "4CAD/4CAD Group/4CAD administration/mutuelle HENNER.md"
+      ]
+    },
+    {
+      "id": "writing-1796740060346-nnfkqx",
+      "startTime": "2026-12-08T14:27:40.346Z",
+      "endTime": "2026-12-08T15:39:14.991Z",
+      "wordsWritten": 59,
+      "filesEdited": [
+        "4CAD/4CAD Group/Hebdomadaires.md"
+      ]
+    }
+  ],
+  "trackWritingSessions": false,
+  "enableWorldBuilding": true,
+  "cultureFolderPath": "",
+  "economyFolderPath": "",
+  "factionFolderPath": "",
+  "magicSystemFolderPath": "",
+  "enableSensoryProfiles": true,
+  "hiddenDashboardTabs": [],
+  "defaultCustomFields": {},
+  "customFieldDefinitions": {},
+  "templateStorageFolder": "StorytellerSuite/Templates",
+  "showBuiltInTemplates": true,
+  "showCommunityTemplates": false,
+  "disableAutoFolderCreation": false,
+  "defaultTemplates": {},
+  "tiling": {
+    "autoGenerateThreshold": 2000,
+    "tileSize": 256,
+    "showProgressNotifications": true
+  },
+  "storyDrafts": [],
+  "compileWorkflows": [],
+  "defaultCompileWorkflow": "reader-draft-workflow",
+  "dailyWordCountGoal": 1000,
+  "dailyWordCountGoalFolders": [],
+  "showWordCountInStatusBar": true,
+  "notifyOnGoalReached": true,
+  "countDeletionsForGoal": false,
+  "dailyWritingStats": [
+    {
+      "date": "2026-12-08",
+      "wordsWritten": 493,
+      "wordsDeleted": 338,
+      "netWords": 155,
+      "timeSpent": 0,
+      "scenesEdited": [],
+      "goalMet": false
+    },
+    {
+      "date": "2026-12-09",
+      "wordsWritten": 0,
+      "wordsDeleted": 0,
+      "netWords": 0,
+      "timeSpent": 0,
+      "scenesEdited": [],
+      "goalMet": false
+    }
+  ],
+  "dashboardAccentBorders": false,
+  "compileScriptsFolder": "StorytellerSuite/CompileScripts",
+  "manuscriptOutputFolder": "StorytellerSuite/Manuscripts",
+  "disableLeafletGlobalExposure": false,
+  "characterSheetTemplates": [],
+  "defaultCharacterSheetTemplateId": "classic",
+  "customCompileSteps": [],
+  "enableCustomCompileJs": false,
+  "interfaceMode": "auto",
+  "promptNewSceneFiles": true
+}

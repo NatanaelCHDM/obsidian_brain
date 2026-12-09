@@ -4,107 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "7b71f4515a7a67d3",
+        "id": "7256e5b91c4b4670",
         "type": "tabs",
         "children": [
           {
-            "id": "4e433222340646ec",
-            "type": "leaf",
-            "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Vue graphique"
-            }
-          },
-          {
-            "id": "d86a62497c268a93",
-            "type": "leaf",
-            "state": {
-              "type": "graph-insight-view",
-              "state": {
-                "version": 1,
-                "hardQuery": "",
-                "appearance": {
-                  "version": 1,
-                  "mode": "modern",
-                  "panel": {
-                    "channels": {
-                      "size": "links-out",
-                      "color": "cluster",
-                      "glow": "file-size"
-                    },
-                    "colorPreset": "galaxy",
-                    "nodeStyle": "glow",
-                    "overlays": {
-                      "orphans": false,
-                      "deadEnds": false,
-                      "broken": false
-                    },
-                    "showBubbles": false,
-                    "showTimeline": false,
-                    "showTrail": false,
-                    "labels": {
-                      "hoverOnly": false,
-                      "hubs": 8,
-                      "fadeMs": 200,
-                      "rank": "degree",
-                      "show": true,
-                      "fontSize": 11,
-                      "zoomThreshold": 1.53,
-                      "maxCount": 140,
-                      "scaleWithZoom": true
-                    },
-                    "edges": {
-                      "show": true,
-                      "width": 2,
-                      "opacity": 1,
-                      "curvature": 0.18
-                    },
-                    "glowIntensity": 1,
-                    "folders": {
-                      "enabled": true,
-                      "level": "top",
-                      "overrides": {}
-                    },
-                    "nodeScale": 1.55,
-                    "view3d": {
-                      "enabled": true,
-                      "depthSource": "physics",
-                      "focal": 900
-                    }
-                  }
-                },
-                "camera": {
-                  "viewport": {
-                    "centerX": 0,
-                    "centerY": 0,
-                    "scale": 1,
-                    "referenceScale": 1
-                  },
-                  "camera3d": {
-                    "position": {
-                      "x": 0,
-                      "y": 0,
-                      "z": -1182.5374946594238
-                    },
-                    "pivot": {
-                      "x": 0,
-                      "y": 0,
-                      "z": 0
-                    },
-                    "yaw": 0,
-                    "pitch": 0
-                  }
-                },
-                "overview": true
-              },
-              "icon": "lucide-ghost",
-              "title": "graph-insight-view"
-            }
-          },
-          {
-            "id": "a34598222a1f62ca",
+            "id": "ed46a5e541afa1b7",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -117,8 +21,7 @@
               "title": "Hebdomadaires"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -177,7 +80,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 265.5
   },
   "right": {
     "id": "acd4502359a954db",
@@ -241,20 +144,31 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "4CAD Group/Starter Pack.md",
+                "file": "4CAD/GIT.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Starter Pack"
+              "title": "Plan"
+            }
+          },
+          {
+            "id": "ee8cd0abbcc1d7c1",
+            "type": "leaf",
+            "state": {
+              "type": "storyteller-dashboard-view",
+              "state": {},
+              "icon": "book-open",
+              "title": "Storyteller Suite"
             }
           }
-        ]
+        ],
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
-    "width": 300,
+    "width": 311.0999755859375,
     "collapsed": true
   },
   "left-ribbon": {
@@ -267,57 +181,62 @@
       "templates:Insérer le modèle": false,
       "command-palette:Ouvrir la palette de commandes": false,
       "obsidian-excalidraw-plugin:New drawing": false,
-      "graph-insight:Ouvrir Advanced Graph View": false
+      "graph-insight:Ouvrir Advanced Graph View": false,
+      "mandala-chart:Open Mandala Chart": false,
+      "storyteller-suite:Open storyteller dashboard": false,
+      "storyteller-suite:Open campaign view": false,
+      "storyteller-suite:Apply template to story": false
     }
   },
-  "active": "a34598222a1f62ca",
+  "active": "ed46a5e541afa1b7",
   "lastOpenFiles": [
-    "4CAD/A ranger/alimentation.md",
-    "4CAD/A ranger/Installation.md",
-    "4CAD/4CAD Group/Compétences/outils-nexus.md",
-    "4CAD/4CAD Group/Compétences/glossaire-nexus.md",
+    "4CAD/GIT.md",
+    "StorytellerSuite/Templates/Notes/CampaignSessions",
+    "StorytellerSuite/Templates/Notes/Books",
+    "StorytellerSuite/Templates/Notes/CompendiumEntries",
+    "StorytellerSuite/Templates/Notes/References",
+    "StorytellerSuite/Templates/Notes/Scenes",
+    "StorytellerSuite/Templates/Notes/Chapters",
+    "StorytellerSuite/Templates/Notes/MagicSystems",
+    "StorytellerSuite/Templates/Notes/Economies",
+    "StorytellerSuite/Templates/Notes/Cultures",
+    "StorytellerSuite/Templates/Notes/Maps",
+    "datas/Jackson Walker/Les Chroniques du Marcheur/Vol.001 - Les Bas Fonds/Tracks/Global Timeline.md",
     "4CAD/4CAD Group/Hebdomadaires.md",
-    "4CAD/4CAD Group/Compétences/Caude Code PRO.md",
-    "4CAD/4CAD Group/Compétences/Sans titre.md",
-    "datas/Isaac Nowill/Méthode/Gestion/obsidian.md",
-    "4CAD/veille-tech serveur mcp.md",
-    "4CAD/4CAD Group/Projets/projet-TWX (init)/developpement/doc-installation.md",
-    "4CAD/4CAD Group/Projets/projet-TWX (init)/developpement/BACKNOTES_SEMAINE_48.md",
-    "4CAD/4CAD Group/Projets/projet-TWX (init)/developpement/axis-thingworx_ex2.md",
-    "4CAD/4CAD Group/Projets/projet-TWX (init)/developpement/axis-thingworx_ex1.md",
-    "4CAD/4CAD Group/Projets/projet-TWX (init)/TWX_init_nexus.md",
-    "4CAD/4CAD Group/Projets/projet-TWX (init)/developpement",
-    "4CAD/4CAD Group/Projets/projet-TWX (init)",
-    "4CAD/4CAD Group/Projets/projet-LM/LMA2-conception/LMA2-cadrage/LMA2_presentation_projet.jb.md",
-    "4CAD/4CAD Group/Projets/projet-LM/LMA2-conception/LMA2-cadrage/LMA2_chiffrage_script.jb.md",
-    "4CAD/4CAD Group/Projets/projet-LM/LMA2-conception/LMA2-cadrage/LMA2_cadrage_script.jb.md",
-    "4CAD/4CAD Group/Projets/projet-LM/LMA2-conception/LMA2_user-stories.md",
-    "4CAD/4CAD Group/Projets/projet-LM/LMA2-conception/LMA2_schema_twx.jb.md",
-    "4CAD/4CAD Group/Projets/projet-LM/LMA2-conception/LMA2_bdd.md",
-    "4CAD/4CAD Group/Projets/projet-LM/LMA2-conception/LMA2-cadrage",
-    "4CAD/4CAD Group/Projets/projet-LM/LM_nexus.md",
-    "4CAD/4CAD Group/Projets/projet-LM/LMA2-conception",
-    "4CAD/4CAD Group/Projets/projet-LM",
-    "4CAD/4CAD Group/Projets/projet-IA/Snowflake Cortex.md",
-    "4CAD/4CAD Group/Projets/projet-IA/questions studio copilot.md",
-    "4CAD/4CAD Group/Projets/projet-IA/PandasAI.md",
-    "4CAD/4CAD Group/Projets/projet-IA/NoteBookLM.md",
-    "4CAD/4CAD Group/Projets/projet-IA/agents_ia.md",
-    "4CAD/4CAD Group/Projets/projet-IA",
-    "4CAD/4CAD Group/Projets/projet-ALM/LMA1-livrable/LMA-restitution",
-    "4CAD/4CAD Group/Projets/projet-ALM/LMA1-livrable/LMA-documentation",
-    "4CAD/4CAD Group/Projets/projet-ALM/LMA1-livrable",
-    "4CAD/4CAD Group/Projets/projet-ALM/LMA1-conception/LMA-suivi",
-    "4CAD/4CAD Group/Projets/projet-ALM/LMA1-attachments/att-projects/LMA-assets/LMA-schemas/sketchs/LMA-wireframes-ui.png",
-    "4CAD/4CAD Group/Projets/projet-ALM/LMA1-attachments/att-projects/LMA-assets/LMA-schemas/sketchs/LMA-wireframes-ui-sketch1.png",
-    "4CAD/4CAD Group/Projets/projet-ALM/LMA1-attachments/att-projects/LMA-assets/LMA-schemas/sketchs/LMA-wireframes-ui-mc-sketch1.png",
-    "4CAD/4CAD Group/Projets/projet-ALM/LMA1-attachments/att-projects/LMA-assets/LMA-schemas/sketchs/LMA-modele-twx-sketch1.png",
-    "4CAD/4CAD Group/Projets/projet-ALM/LMA1-attachments/att-projects/LMA-assets/LMA-schemas/sketchs/LMA-diag-sequence-sketch2.png",
-    "4CAD/4CAD Group/Projets/projet-ALM/LMA1-attachments/att-projects/LMA-assets/LMA-schemas/sketchs/LMA-diag-sequence-sketch1.png",
-    "4CAD/4CAD Group/Projets/projet-ALM/LMA1-attachments/att-projects/LMA-assets/LMA-schemas/sketchs/LMA-diag-contexte-sketch1.png",
-    "4CAD/4CAD Group/Projets/projet-ALM/LMA1-attachments/att-projects/LMA-assets/LMA-schemas/sketchs/LMA-diag-contexte-sketch2.png",
-    "4CAD/4CAD Group/Projets/projet-ALM/LMA1-attachments/att-projects/LMA-assets/LMA-schemas/LMA-wireframes-ui-mc.png",
-    "4CAD/4CAD Group/Projets/projet-ALM/LMA1-attachments/att-projects/LMA-assets/LMA-schemas/LMA-modele-twx.png",
+    "4CAD/4CAD Group/pièces jointes/att-elearning-img/att-dokeos/Pasted image 20250926122542.png",
+    "4CAD/4CAD Group/Starterpacks.md",
+    "4CAD/4CAD Group/4CAD administration/mutuelle HENNER.md",
+    "4CAD/Sans titre.md",
+    "4CAD/Reflexion.md",
+    "4CAD/Playlists.md",
+    "datas/Bienvenu.md",
+    "README.md",
+    "datas/Jackson Walker/Les Chroniques du Marcheur/Worldbuilding/Almanach/protagonistes/Yggdragore.md",
+    "datas/Jackson Walker/Les Chroniques du Marcheur/Worldbuilding/Almanach/protagonistes/Valinia.md",
+    "datas/Jackson Walker/Les Chroniques du Marcheur/Worldbuilding/Almanach/protagonistes/Sr Belairo.md",
+    "datas/Jackson Walker/Les Chroniques du Marcheur/Worldbuilding/Almanach/protagonistes/Simut.md",
+    "datas/Jackson Walker/Les Chroniques du Marcheur/Worldbuilding/Almanach/protagonistes/Reif Eisenblum.md",
+    "datas/Jackson Walker/Les Chroniques du Marcheur/Worldbuilding/Almanach/protagonistes/Overdrive.md",
+    "datas/Jackson Walker/Les Chroniques du Marcheur/Worldbuilding/Almanach/protagonistes/Matthieu.md",
+    "datas/Jackson Walker/Les Chroniques du Marcheur/Worldbuilding/Almanach/protagonistes/Loutres Lunaires.md",
+    "datas/Jackson Walker/Les Chroniques du Marcheur/Worldbuilding/Almanach/protagonistes/Le Mans.md",
+    "datas/Jackson Walker/Les Chroniques du Marcheur/Worldbuilding/Almanach/protagonistes/Laila.md",
+    "datas/Jackson Walker/Les Chroniques du Marcheur/Worldbuilding/Almanach/protagonistes/Korianne Exupery.md",
+    "datas/Jackson Walker/Les Chroniques du Marcheur/Worldbuilding/Almanach/protagonistes/Kaleb.md",
+    "datas/Jackson Walker/Les Chroniques du Marcheur/Worldbuilding/Almanach/protagonistes/Jacob.md",
+    "datas/Jackson Walker/Les Chroniques du Marcheur/Worldbuilding/Almanach/protagonistes/Jackson.md",
+    "datas/Jackson Walker/Les Chroniques du Marcheur/Worldbuilding/Almanach/protagonistes/Ferros.md",
+    "datas/Jackson Walker/Les Chroniques du Marcheur/Worldbuilding/Almanach/protagonistes/Don Valmarone.md",
+    "Sans titre.canvas",
+    "4CAD/4CAD Group/4CAD Projets/projet-ALM/LMA1-attachments/att-projects/LMA-assets/LMA-schemas/sketchs/LMA-wireframes-ui.png",
+    "4CAD/4CAD Group/4CAD Projets/projet-ALM/LMA1-attachments/att-projects/LMA-assets/LMA-schemas/sketchs/LMA-wireframes-ui-sketch1.png",
+    "4CAD/4CAD Group/4CAD Projets/projet-ALM/LMA1-attachments/att-projects/LMA-assets/LMA-schemas/sketchs/LMA-wireframes-ui-mc-sketch1.png",
+    "4CAD/4CAD Group/4CAD Projets/projet-ALM/LMA1-attachments/att-projects/LMA-assets/LMA-schemas/sketchs/LMA-modele-twx-sketch1.png",
+    "4CAD/4CAD Group/4CAD Projets/projet-ALM/LMA1-attachments/att-projects/LMA-assets/LMA-schemas/sketchs/LMA-diag-sequence-sketch2.png",
+    "4CAD/4CAD Group/4CAD Projets/projet-ALM/LMA1-attachments/att-projects/LMA-assets/LMA-schemas/sketchs/LMA-diag-sequence-sketch1.png",
+    "4CAD/4CAD Group/4CAD Projets/projet-ALM/LMA1-attachments/att-projects/LMA-assets/LMA-schemas/sketchs/LMA-diag-contexte-sketch1.png",
+    "4CAD/4CAD Group/4CAD Projets/projet-ALM/LMA1-attachments/att-projects/LMA-assets/LMA-schemas/sketchs/LMA-diag-contexte-sketch2.png",
+    "4CAD/4CAD Group/4CAD Projets/projet-ALM/LMA1-attachments/att-projects/LMA-assets/LMA-schemas/LMA-wireframes-ui-mc.png",
     "P6-4CAD-IOT/p6-administration/p6-reunions/P6.canvas",
     "To Clean/Sans titre.canvas",
     "4CAD Group/Politics/Intégration/Sans titre.canvas",

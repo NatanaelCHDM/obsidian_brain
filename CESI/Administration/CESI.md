@@ -6,10 +6,26 @@ Mot de Passe : Tu67@Fa51:jE38/D
 
 # Formations
 
-- [[CESI anglais]]
-- [[CESI pilotage tableau de bord]]
-- [[CESI architecture logicielle]]
+| Cours                    | Intervenant | Link                                               |
+| ------------------------ | ----------- | -------------------------------------------------- |
+| Anglais                  |             | [[CESI anglais]]                                   |
+| Pilotage Tableau de Bord |             | [[CESI pilotage tableau de bord]]                  |
+| Architecture Logicielle  |             | [[CESI architecture logicielle]]                   |
+| Projet Carré/Cube        |             | [[datas/Rory Mallory/jsp/brainstorm\|brainstorm]]] |
+| Audit                    |             | [[AUDIT.xmind]]                                    |
+| Ethique et Morale        |             | [[Prise de notes.xmind]]                           |
+| LLM                      |             | [[CESI/Formations/LLM/ia\|ia]]                     |
+| Test de Sécurité         |             | [[Test de la sécurité du système.xmind]]           |
 
+- 
+- 
+- 
+
+
+
+Choisir son interlocuteur
+- Retard/Absence : Patrice
+- Mon dossier : Vanessa
 
 
 Link

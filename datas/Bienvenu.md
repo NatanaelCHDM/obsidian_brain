@@ -7,19 +7,19 @@ Lorsque vous serez prêt, supprimez cette note et faites ce coffre vôtre.
 
 ---
 
-- [[aleksander_nexus]]
+- aleksander_nexus
 	
-- [[icarus_nexus]]
+- icarus_nexus
 	
-- [[isaac_nexus]]
+- isaac_nexus
 	
-- [[johnny_nexus]]
+- johnny_nexus
 	
-- [[rory nexus]]
+- rory nexus
 	
-- [[thaddheus_nexus]]
+- thaddheus_nexus
 	
-- [[jackson_nexus]]
+- jackson_nexus
 
 
 

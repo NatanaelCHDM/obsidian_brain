@@ -26,7 +26,7 @@
       "repel": 112,
       "linkDistance": 20,
       "centering": 0.085,
-      "linkStrength": 0.08,
+      "linkStrength": 0.6,
       "velocityDecay": 0.45,
       "elasticity": 0.35,
       "freeLayout": true,

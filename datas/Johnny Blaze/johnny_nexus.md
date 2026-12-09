@@ -2,14 +2,12 @@
 
 
 
-| Projet | Tri | Link                 | Description |
-| ------ | --- | -------------------- | ----------- |
-|        | BBF | [link](BBF_nexus.md) |             |
-|        | BLE | [link](BLE_nexus.md) |             |
-|        | DAP | [link](DAP_nexus)    |             |
-|        | MGA | [link](MGA_nexus)    |             |
-|        | NES | [link](NES_nexus)    |             |
-|        | ORW | [link](ORW_nexus)    |             |
-|        | WCW | [link](WCW_nexus)    |             |
-|        | DAE | [link](DAE_nexus)    |             |
-|        | DVC | [link](DVC_nexus.md) |             |
+| Tri                              | Link                  | Description |
+| -------------------------------- | --------------------- | ----------- |
+| Blendora                         | [[BLENDORA read me]]  |             |
+| Mosynes Gallery                  |                       |             |
+| Neural ES                        | [[NEURAL ES read me]] |             |
+| Orflow                           | [[ORFLOW read me]]    |             |
+| The World of Walker's Chronicles | [link](WCW_nexus)     |             |
+| DVC                              | [link](DVC_nexus.md)  |             |
+| Kresus                           | [[KRESUS read me]]    |             |

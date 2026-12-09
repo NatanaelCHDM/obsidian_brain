@@ -7,16 +7,16 @@
   "showOrphans": true,
   "collapse-color-groups": true,
   "colorGroups": [],
-  "collapse-display": false,
+  "collapse-display": true,
   "showArrow": false,
   "textFadeMultiplier": -0.9,
-  "nodeSizeMultiplier": 0.558948995363215,
+  "nodeSizeMultiplier": 0.752828438948995,
   "lineSizeMultiplier": 1.15838861182395,
   "collapse-forces": false,
-  "centerStrength": 0.459659969088099,
-  "repelStrength": 11.5301689460982,
+  "centerStrength": 0.533848531684699,
+  "repelStrength": 20,
   "linkStrength": 1,
   "linkDistance": 30,
-  "scale": 0.10335742406615608,
-  "close": true
+  "scale": 0.07058167567046464,
+  "close": false
 }

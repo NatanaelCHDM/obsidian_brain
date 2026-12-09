@@ -5,7 +5,7 @@ Les [[Questionnements 1]] me serviront à briller en société, à réussir à c
 
 Je veux devenir plus imprévisible, je veux cultiver ma [[datas/Rory Mallory/jsp/Spontanéité]]
 
-Je veux maitriser mon mood, et je sais que la musique peut m'y aider, c'est pourquoi je veux retravailler mes [[datas/Johnny Blaze/Thématiques/Playlists]]
+Je veux maitriser mon mood, et je sais que la musique peut m'y aider, c'est pourquoi je veux retravailler mes [[datas/Johnny Blaze/project ORFLOW/ORW-conception/Playlists]]
 
 
 

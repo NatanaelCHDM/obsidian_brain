@@ -13,8 +13,8 @@ https://gitlab.com/4cad-group/delivery/data/internal/poc/heritage
 
 [https://www.sbert.net/index.html](https://www.sbert.net/index.html "https://www.sbert.net/index.html")
 
-
-## SEMAINE 49  |  DU 07 AU 11/12/2026
+Ara Canal
+## SEMAINE 50  |  DU 07 AU 11/12/2026
 
 ### Vendredi 11 Décembre 2026
 
@@ -23,6 +23,25 @@ https://gitlab.com/4cad-group/delivery/data/internal/poc/heritage
 ### Mercredi 9 Décembre 2026
 
 ### Mardi 8 Décembre 2026
+
+Romain Turpeau
+
+[4 RAG] Présentation du résultat
+- Campagne de tests
+- A voir mercredi
+
+
+[CESI] Rentrée et premiers cours
+
+[[mutuelle HENNER]]
+
+J'ai remarqué que sur ton écran tu semblais cliquer sur le logo thingworx visible sur la barre latérale gauche, je n'arrive pas à l'activer​‌
+
+Le logo n'est dispo que sur la version dispo sur la branche dev_v1.1​‌
+
+Je suis passé sur la branche dev_v1.1, est-ce que tu aurais une idée pour pouvoir acceder aux fonctionnalitées de l'extension Project helper​‌
+
+
 
 ### Lundi 7 Décembre 2026
 
@@ -167,7 +186,7 @@ https://bauldeury.com/index.html
 
 L'alecton
 
-## SEMAINE 46  |  DU 9 AU 10/11/2026
+## SEMAINE 46  |  DU 09 AU 10/11/2026
 
 ### Mardi 10 Novembre 2026
 
