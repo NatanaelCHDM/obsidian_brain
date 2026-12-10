@@ -138,6 +138,69 @@
       "filesEdited": [
         "4CAD/4CAD Group/Hebdomadaires.md"
       ]
+    },
+    {
+      "id": "writing-1796804407673-dc2q6w",
+      "startTime": "2026-12-09T08:20:07.673Z",
+      "endTime": "2026-12-09T08:45:03.226Z",
+      "wordsWritten": 12,
+      "filesEdited": [
+        "4CAD/4CAD Group/Hebdomadaires.md"
+      ]
+    },
+    {
+      "id": "writing-1796807673732-8a0ntv",
+      "startTime": "2026-12-09T09:14:33.732Z",
+      "endTime": "2026-12-09T10:22:55.107Z",
+      "wordsWritten": 20,
+      "filesEdited": [
+        "4CAD/4CAD Group/Hebdomadaires.md"
+      ]
+    },
+    {
+      "id": "writing-1796811775137-t9brth",
+      "startTime": "2026-12-09T10:22:55.137Z",
+      "endTime": "2026-12-09T10:23:05.682Z",
+      "wordsWritten": 5
+    },
+    {
+      "id": "writing-1796811785807-0cb8s1",
+      "startTime": "2026-12-09T10:23:05.807Z",
+      "endTime": "2026-12-09T10:32:48.458Z",
+      "wordsWritten": 4,
+      "filesEdited": [
+        "4CAD/4CAD Group/4CAD administration/cadre natanael.md"
+      ]
+    },
+    {
+      "id": "writing-1796812925243-kjs0ly",
+      "startTime": "2026-12-09T10:42:05.243Z",
+      "endTime": "2026-12-09T11:10:26.508Z",
+      "wordsWritten": 8,
+      "filesEdited": [
+        "4CAD/4CAD Group/point FY27.md"
+      ]
+    },
+    {
+      "id": "writing-1796814640670-ahtuoa",
+      "startTime": "2026-12-09T11:10:40.670Z",
+      "endTime": "2026-12-09T11:10:57.043Z",
+      "wordsWritten": 265
+    },
+    {
+      "id": "writing-1796814660763-0ygc9r",
+      "startTime": "2026-12-09T11:11:00.763Z",
+      "endTime": "2026-12-09T11:11:19.338Z",
+      "wordsWritten": 265
+    },
+    {
+      "id": "writing-1796814679436-qdewlb",
+      "startTime": "2026-12-09T11:11:19.436Z",
+      "endTime": "2026-12-09T11:11:35.567Z",
+      "wordsWritten": 8,
+      "filesEdited": [
+        "4CAD/4CAD Group/4CAD administration/Reunions/meeting-nexus.md"
+      ]
     }
   ],
   "trackWritingSessions": false,
@@ -180,9 +243,9 @@
     },
     {
       "date": "2026-12-09",
-      "wordsWritten": 0,
+      "wordsWritten": 587,
       "wordsDeleted": 0,
-      "netWords": 0,
+      "netWords": 587,
       "timeSpent": 0,
       "scenesEdited": [],
       "goalMet": false

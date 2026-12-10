@@ -22,6 +22,22 @@ Ara Canal
 
 ### Mercredi 9 Décembre 2026
 
+5 ans que Romain est chez 4CAD
+Richmond
+Romain est architect Délivery
+
+Vérifie la trace, d'où ça vient ?
+regarder la doc de langchain_qdrant
+Problème de Kernel
+torch.AcceleratorError: CUDA error: no kernel
+
+
+- le GPU est reconnu ;
+- CUDA est détecté ;
+- mais le build PyTorch installé ne contient pas les kernels compatibles avec l'architecture `sm_61` de la Quadro P620 (carte utilisé par le serveur)
+
+Lorsque le modèle d'embedding essayait d'utiliser le GPU, CUDA échouait immédiatement.
+
 ### Mardi 8 Décembre 2026
 
 Romain Turpeau
@@ -237,6 +253,12 @@ rm -rv .venv
 1905
 
 data/pdfs/5_pdf/ConnexLab/Desoutter
+
+
+
+
+
+
 
 
 ### Mercredi 4 Novembre 2026
