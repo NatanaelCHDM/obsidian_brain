@@ -14,11 +14,96 @@ https://gitlab.com/4cad-group/delivery/data/internal/poc/heritage
 [https://www.sbert.net/index.html](https://www.sbert.net/index.html "https://www.sbert.net/index.html")
 
 Ara Canal
+
+## SEMAINE 51  |  DU 14 AU 18/12/2026
+
+### Vendredi 18 Décembre 2026
+### Jeudi 17 Décembre 2026
+### Mercredi 16 Décembre 2026
+### Mardi 15 Décembre 2026
+### Lundi 14 Décembre 2026
+
+/!\ Commencer par lire les documents tuteur d'ana Paula
+
+
+
 ## SEMAINE 50  |  DU 07 AU 11/12/2026
 
 ### Vendredi 11 Décembre 2026
 
+
+Sofiane aimerais faire un point à la fin de la semaine prochaine
+Le client MGTECH qui a relancer Pierrick BESNET, il souhaite réaliser une présentation au client mi-janvier
+On va prévoir une première itération de présentation, une synthèse
+1. Jason
+2. Romain (pas la bonne idée)
+3. Clément et Moi
+ça va être nous
+
+
+Romain, veut tester 4RAG avec 8 pdfs qui représentent des sous parties (chaque PDF fait une centaines de pages)
+ISA95
+
+Je vais faire une documentation pour expliquer comment on va le faire
+
+Romain à relancer Sofiane pour avoir des documents clients, pour avoir un jeu de données
+
+---
+
+Semaine bien, tests et déboggage
+
+
+---
+
+Synthèse du projet 4RAG
+
+Je n'ai rien modifié. Les seules requêtes vers Qdrant étaient des lectures. Racine du dépôt : \\wsl.localhost\Ubuntu\home\nchereaudemedina\heritage\4rag. Les chemins ci-dessous sont relatifs à cette racine.
+
+Le point central : le pipeline RAG complet vit dans approches/4rag-ingester/. Le dossier app/ est une interface Streamlit qui appelle cette API. Plusieurs documents du dépôt (HOWTO.md, docs/architecture/approches.md) décrivent une stack différente du code réel (BGE-m3 et PGVector, au lieu de MiniLM et Qdrant). Le code fait foi.
+
+---
+
+[[Claude Code - comprendre ]]
+
+
 ### Jeudi 10 Décembre 2026
+
+TRAITEMENT DU BEUG : MULTI-LANGAGE
+
+Regarder le problème de langue, il a du mal à distinguer les langues
+le modèle utilisé quand on va cherche la base
+le même modèle qui transforme la question pour aller chercher la réponse
+get_embedding_model
+
+lint face
+BGEM3
+Poser des questions en français sur des documents en anglais
+
+Essaie de remplacer le modèle
+pas besoin de rejouer le parse des PDFs mais si l'embedding, il faut se connecter à l'interface Qdrant, localhost://6333... refaire ingérer
+
+---
+
+Une alternative de d'abord traduire et ensuite questionner ?
+
+Est-ce que le langage est stockée quelque part ? Sur la personne que j'interroge est-ce que je traduis ou je ne traduis pas ?
+
+Jalon de la présentation
+
+Sujet de la mission : la traduction
+
+MG - TECH
+
+Il me demande : en quelques points comment je présenterai : le sujet
+L'IA, contextualiser, 
+
+Romain va se rapprocher de Jason pour voir les jalons
+
+
+En résumé, ton responsable semble te demander **une étude de faisabilité sur la recherche multilingue dans votre RAG**, avec comme piste principale **le remplacement du modèle d'embedding par BGE-M3**, puis une comparaison avec une approche basée sur la traduction automatique.
+
+
+
 
 ### Mercredi 9 Décembre 2026
 

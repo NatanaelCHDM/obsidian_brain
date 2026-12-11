@@ -27,7 +27,8 @@
 | Alternance             | [[2026-08-15 - Nouveau Contrat 26-27]]                           | 2026-08-15 | Master  |
 | Alternance             | [[2026-08-18 - 1-1 Christopher]]                                 | 2026-08-18 | 1-1     |
 | Projet : LAT s21       | [[2026-09-15 - Standup LAT s21]]                                 | 2026-09-15 | Standup |
-|                        | [[2026-12-09 - point FY27]]                                        |            |         |
+|                        | [[2026-12-09 - point FY27]]                                      |            |         |
+|                        | [[2026-12-10 - Point Tutorat]]                                   |            |         |
 
 
 

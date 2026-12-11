@@ -8,6 +8,26 @@ Les Bonnes Pratiques :
 - Agents : sur besoin 
 
 
+
+## Commande de Claude Code :
+Pour changer de Modèle :
+/model
+
+## Exemple de prompt 
+
+Analyse complètement ce projet RAG. Je cherche à comprendre :
+
+1. Où les embeddings sont générés.
+2. Quel modèle d'embedding est utilisé.
+3. Où est défini get_embedding_model().
+4. Où les documents sont envoyés dans Qdrant.
+5. Quel script permet de réingérer les embeddings.
+6. Comment remplacer le modèle actuel par BAAI/bge-m3.
+7. Quels fichiers doivent être modifiés.
+
+Produis une synthèse avec les chemins complets des fichiers et les extraits de code concernés.
+
+
 ---
 
 🎉 Excellent !

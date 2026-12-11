@@ -201,6 +201,135 @@
       "filesEdited": [
         "4CAD/4CAD Group/4CAD administration/Reunions/meeting-nexus.md"
       ]
+    },
+    {
+      "id": "writing-1796891711335-4p3zlf",
+      "startTime": "2026-12-10T08:35:11.335Z",
+      "endTime": "2026-12-10T08:49:18.776Z",
+      "wordsWritten": 1
+    },
+    {
+      "id": "writing-1796892558795-way6kt",
+      "startTime": "2026-12-10T08:49:18.795Z",
+      "endTime": "2026-12-10T08:49:34.596Z",
+      "wordsWritten": 1
+    },
+    {
+      "id": "writing-1796892574615-ijrz5x",
+      "startTime": "2026-12-10T08:49:34.615Z",
+      "endTime": "2026-12-10T08:52:31.678Z",
+      "wordsWritten": 5,
+      "filesEdited": [
+        "README.md"
+      ]
+    },
+    {
+      "id": "writing-1796892752812-6k98st",
+      "startTime": "2026-12-10T08:52:32.812Z",
+      "endTime": "2026-12-10T10:54:03.889Z",
+      "wordsWritten": 79,
+      "filesEdited": [
+        "4CAD/4CAD Group/Hebdomadaires.md"
+      ]
+    },
+    {
+      "id": "writing-1796900043915-j9tcli",
+      "startTime": "2026-12-10T10:54:03.915Z",
+      "endTime": "2026-12-10T13:11:23.625Z",
+      "wordsWritten": 11,
+      "filesEdited": [
+        "4CAD/4CAD Group/4CAD connaissances/Caude Code PRO.md"
+      ]
+    },
+    {
+      "id": "writing-1796908301372-g3p7j0",
+      "startTime": "2026-12-10T13:11:41.372Z",
+      "endTime": "2026-12-10T13:11:56.490Z",
+      "wordsWritten": 9,
+      "filesEdited": [
+        "4CAD/4CAD Group/4CAD administration/Reunions/meeting-nexus.md"
+      ]
+    },
+    {
+      "id": "writing-1796908316554-pj316x",
+      "startTime": "2026-12-10T13:11:56.554Z",
+      "endTime": "2026-12-10T15:01:38.243Z",
+      "wordsWritten": 107,
+      "filesEdited": [
+        "4CAD/4CAD Group/4CAD administration/Reunions/2026-12-10 - Point Tutorat.md"
+      ]
+    },
+    {
+      "id": "writing-1796977332617-5ugqc5",
+      "startTime": "2026-12-11T08:22:12.617Z",
+      "endTime": "2026-12-11T09:32:19.545Z",
+      "wordsWritten": 107,
+      "filesEdited": [
+        "4CAD/4CAD Group/Hebdomadaires.md"
+      ]
+    },
+    {
+      "id": "writing-1796981539571-79cd8h",
+      "startTime": "2026-12-11T09:32:19.571Z",
+      "endTime": "2026-12-11T09:50:59.787Z",
+      "wordsWritten": 2,
+      "filesEdited": [
+        "4CAD/Scenario/valkerra - bio.md"
+      ]
+    },
+    {
+      "id": "writing-1796982693372-rrpwou",
+      "startTime": "2026-12-11T09:51:33.372Z",
+      "endTime": "2026-12-11T11:12:20.036Z",
+      "wordsWritten": 10,
+      "filesEdited": [
+        "4CAD/Scenario/valkerra - bio.md"
+      ]
+    },
+    {
+      "id": "writing-1796987540179-g05iwc",
+      "startTime": "2026-12-11T11:12:20.179Z",
+      "endTime": "2026-12-11T13:40:39.508Z",
+      "wordsWritten": 42,
+      "filesEdited": [
+        "4CAD/4CAD Group/Hebdomadaires.md"
+      ]
+    },
+    {
+      "id": "writing-1796996439534-ph9ilb",
+      "startTime": "2026-12-11T13:40:39.534Z",
+      "endTime": "2026-12-11T14:12:36.890Z",
+      "wordsWritten": 77,
+      "filesEdited": [
+        "4CAD/4CAD Group/4CAD connaissances/Caude Code PRO.md"
+      ]
+    },
+    {
+      "id": "writing-1796998356999-3s1tfx",
+      "startTime": "2026-12-11T14:12:36.999Z",
+      "endTime": "2026-12-11T14:17:57.361Z",
+      "wordsWritten": 1494,
+      "filesEdited": [
+        "4CAD/4CAD Group/Hebdomadaires.md"
+      ]
+    },
+    {
+      "id": "writing-1796998807514-aiwt1v",
+      "startTime": "2026-12-11T14:20:07.514Z",
+      "endTime": "2026-12-11T14:26:49.016Z",
+      "wordsWritten": 0,
+      "filesEdited": [
+        "4CAD/4CAD Group/Hebdomadaires.md"
+      ]
+    },
+    {
+      "id": "writing-1796999209031-74h453",
+      "startTime": "2026-12-11T14:26:49.031Z",
+      "endTime": "2026-12-11T15:41:40.842Z",
+      "wordsWritten": 541,
+      "filesEdited": [
+        "Claude Code - comprendre.md"
+      ]
     }
   ],
   "trackWritingSessions": false,
@@ -252,12 +381,21 @@
     },
     {
       "date": "2026-12-10",
-      "wordsWritten": 0,
+      "wordsWritten": 213,
       "wordsDeleted": 0,
-      "netWords": 0,
+      "netWords": 213,
       "timeSpent": 0,
       "scenesEdited": [],
       "goalMet": false
+    },
+    {
+      "date": "2026-12-11",
+      "wordsWritten": 2273,
+      "wordsDeleted": 1410,
+      "netWords": 863,
+      "timeSpent": 0,
+      "scenesEdited": [],
+      "goalMet": true
     }
   ],
   "dashboardAccentBorders": false,

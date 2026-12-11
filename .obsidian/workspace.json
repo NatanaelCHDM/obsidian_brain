@@ -13,30 +13,29 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "4CAD/4CAD Group/Hebdomadaires.md",
+                "file": "4CAD/GIT.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Hebdomadaires"
+              "title": "GIT"
             }
           },
           {
-            "id": "086a6db7e15b5b7d",
+            "id": "1cabefa80a711f90",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "new test.md",
+                "file": "4CAD/Scenario/valkerra - bio.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "new test"
+              "title": "valkerra - bio"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -70,7 +69,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "--list",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -91,11 +90,12 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
-    "width": 227.89999389648438
+    "width": 200
   },
   "right": {
     "id": "acd4502359a954db",
@@ -203,11 +203,19 @@
       "storyteller-suite:Apply template to story": false
     }
   },
-  "active": "086a6db7e15b5b7d",
+  "active": "ed46a5e541afa1b7",
   "lastOpenFiles": [
     "4CAD/4CAD Group/Hebdomadaires.md",
-    "new test.md",
+    "4CAD/GIT.md",
+    "Claude Code - comprendre.md",
+    "README.md",
+    "4CAD/Scenario/valkerra - bio.md",
+    "4CAD/4CAD Group/4CAD connaissances/Caude Code PRO.md",
+    "4CAD/Scenario/zephir - alma.md",
+    "4CAD/4CAD Group/4CAD administration/Reunions/2026-12-10 - Point Tutorat.md",
     "4CAD/4CAD Group/4CAD administration/Reunions/meeting-nexus.md",
+    "4CAD/4CAD Group/4CAD administration/cadre natanael.md",
+    "new test.md",
     "4CAD/4CAD Group/4CAD administration/Reunions/2026-12-09 - point FY27.md",
     "4CAD/4CAD Group/4CAD administration/Reunions/2026-10-06 - 1-1 Aurore.md",
     "4CAD/4CAD Group/Starterpacks.md",
@@ -217,9 +225,7 @@
     "CESI/Formations/CESI single/Prise de notes.xmind",
     "CESI/Formations/CESI single/AUDIT.xmind",
     "CESI/Formations/CESI projets/Projet GROUP/brainstorm.md",
-    "4CAD/4CAD Group/4CAD administration/cadre natanael.md",
     "4CAD/4CAD Group/4CAD administration/4CAD ordinateur.md",
-    "4CAD/GIT.md",
     "StorytellerSuite/Templates/Notes/CampaignSessions",
     "StorytellerSuite/Templates/Notes/Books",
     "StorytellerSuite/Templates/Notes/CompendiumEntries",
@@ -234,14 +240,8 @@
     "4CAD/Reflexion.md",
     "4CAD/Playlists.md",
     "datas/Bienvenu.md",
-    "README.md",
     "datas/Jackson Walker/Les Chroniques du Marcheur/Worldbuilding/Almanach/protagonistes/Yggdragore.md",
     "datas/Jackson Walker/Les Chroniques du Marcheur/Worldbuilding/Almanach/protagonistes/Valinia.md",
-    "datas/Jackson Walker/Les Chroniques du Marcheur/Worldbuilding/Almanach/protagonistes/Sr Belairo.md",
-    "datas/Jackson Walker/Les Chroniques du Marcheur/Worldbuilding/Almanach/protagonistes/Simut.md",
-    "datas/Jackson Walker/Les Chroniques du Marcheur/Worldbuilding/Almanach/protagonistes/Reif Eisenblum.md",
-    "datas/Jackson Walker/Les Chroniques du Marcheur/Worldbuilding/Almanach/protagonistes/Overdrive.md",
-    "datas/Jackson Walker/Les Chroniques du Marcheur/Worldbuilding/Almanach/protagonistes/Matthieu.md",
     "Sans titre.canvas",
     "4CAD/4CAD Group/4CAD Projets/projet-ALM/LMA1-attachments/att-projects/LMA-assets/LMA-schemas/sketchs/LMA-wireframes-ui.png",
     "4CAD/4CAD Group/4CAD Projets/projet-ALM/LMA1-attachments/att-projects/LMA-assets/LMA-schemas/sketchs/LMA-wireframes-ui-sketch1.png",
