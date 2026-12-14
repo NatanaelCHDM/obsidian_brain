@@ -8,6 +8,8 @@ Les Bonnes Pratiques :
 - Agents : sur besoin 
 
 
+Clé d'authentification : HvT68YqMi7uAjxJComVkA5TioCS1HKKkl86opvbZAWOuzBh1#W-7hmEkB8lnmQabOcfDUdRXMdAuV2u7DJcfHpqiXbao
+
 
 ## Commande de Claude Code :
 Pour changer de Modèle :

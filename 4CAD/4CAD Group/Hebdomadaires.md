@@ -25,7 +25,50 @@ Ara Canal
 
 /!\ Commencer par lire les documents tuteur d'ana Paula
 
+Rédige-moi une explication en Markdown pour expliquer comment intégrer de nouveaux fichiers dans le projet 4RAG
+dans l'ordre il faut vérifier que tout à bien été exécuté
 
+
+
+Par ordre de procedure :
+1. Lancer le docker : docker compose up -d
+2. S'assurer des dépendances : uv sync --all-packages --all-groups
+3. Lancer le serveur Local : uv run uvicorn api.server:app --host 0.0.0.0 --port 8001
+4. Ajouter les PDFs dans : /home/nchereaudemedina/heritage/4rag/approches/4rag-ingester/data/pdfs/5_pdf/mon-dossier
+5. Lancer le traitement des PDFs : uv run approches/4rag-ingester/src/rag/load_models.py
+6. Allé sur l'interface : http://localhost:8501/
+7. Normalement on verra les nouveaux PDFs, cliquer sur Analyser, Ingérer
+8. Allé sur l'interface : http://localhost:8502/
+
+
+
+cd app
+
+uv run streamlit run src/app.py
+
+
+uv sync --all-packages --all-groups
+cd app
+uv run streamlit run src/app.py
+uv run uvicorn api.server:app --host 0.0.0.0 --port 8001
+Tester sur : http://localhost:8502/
+
+
+uv run approches/4rag-ingester/src/rag/load_models.py
+Tester sur : http://localhost:8501/
+
+- J'attends des retours
+
+Pour demain plan de présentation du 4RAG
+- 30min
+- 10-15min pas trop trop dans le détail mais présenter les différents briques
+
+Alimentation on voit ensuite le temps
+
+
+Je dois pouvoir présenter ce projet 4RAG, quel serait la bonne approche pour présenter ce projet de façon concise, pas uniquement l'aspect technique
+
+[[4ARG presentation plan]]
 
 ## SEMAINE 50  |  DU 07 AU 11/12/2026
 
