@@ -18,6 +18,16 @@ Rappel des infos que j'ai :
 | Diner |             |                        |            |          | X          |
 | Soir  | Movie       | Soirée jeux de société |            |          | X          |
 
+
+j'ai besoin d'idées, quels repas faire pour 8 personnes (j'ai 4 repas à faire), pas cher étudiant, nous avons une personne végétarienne donc je veux des alternatives sans viande
+
+|       | Mercredi 30             | Jeudi 31                    | Vendredi 1                   | Samedi 2  | Dimanche 3 |     |
+| ----- | ----------------------- | --------------------------- | ---------------------------- | --------- | ---------- | --- |
+| Midi  | X                       | (8) riz et omelettes        | (8) gratin de pomme de terre | (7) pâtes | X          |     |
+| Diner | (7) gratin de courgette | (8) pâtes à la catalane<br> | (8) macarronis au poivron    | (7) pâtes | X          |     |
+
+
+
 Repas simples :
 - Quiches
 - Pizzas

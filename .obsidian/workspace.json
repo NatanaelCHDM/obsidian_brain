@@ -8,7 +8,7 @@
         "type": "tabs",
         "children": [
           {
-            "id": "b2ea2ce804815447",
+            "id": "0285eb4a008832d2",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -22,21 +22,77 @@
             }
           },
           {
-            "id": "0285eb4a008832d2",
+            "id": "5dda768855a5287d",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "README.md",
+                "file": "Sans titre 3.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "Sans titre 3"
+            }
+          },
+          {
+            "id": "6e1bf17902a413c2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "4CAD/4CAD Group/Hebdomadaires.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Hebdomadaires"
+            }
+          },
+          {
+            "id": "326ed9e2d4660677",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "New Year.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "New Year"
+            }
+          },
+          {
+            "id": "dab3bede5b338298",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Sans titre 2.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Sans titre 2"
+            }
+          },
+          {
+            "id": "55f7458d9263280e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "4CAD/GIT.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "GIT"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -187,25 +243,27 @@
       "command-palette:Ouvrir la palette de commandes": false,
       "obsidian-excalidraw-plugin:New drawing": false,
       "graph-insight:Ouvrir Advanced Graph View": false,
-      "mandala-chart:Open Mandala Chart": false,
-      "storyteller-suite:Open storyteller dashboard": false,
-      "storyteller-suite:Open campaign view": false,
-      "storyteller-suite:Apply template to story": false
+      "mandala-chart:Open Mandala Chart": false
     }
   },
-  "active": "b1e7b846d6242f1f",
+  "active": "326ed9e2d4660677",
   "lastOpenFiles": [
-    "4ARG presentation plan.md",
     "4CAD/4CAD Group/Hebdomadaires.md",
-    "Sans titre.md",
+    "Bilan Annuel.md",
+    "EA - 2026.md",
+    "Sans titre 3.md",
+    "Sans titre 2.md",
     "Sans titre 1.md",
-    "Pasted image 20261214144256.png",
-    "4CAD/4CAD Group/4CAD connaissances/Caude Code PRO.md",
-    "New Year.md",
-    "4CAD/Scenario/valkerra - bio.md",
+    "4CAD/31500 - 43 rue du 10 avril.md",
     "4CAD/GIT.md",
     "Claude Code - comprendre.md",
+    "New Year.md",
+    "Sans titre.md",
     "README.md",
+    "4ARG presentation plan.md",
+    "Pasted image 20261214144256.png",
+    "4CAD/4CAD Group/4CAD connaissances/Caude Code PRO.md",
+    "4CAD/Scenario/valkerra - bio.md",
     "4CAD/Scenario/zephir - alma.md",
     "4CAD/4CAD Group/4CAD administration/Reunions/2026-12-10 - Point Tutorat.md",
     "4CAD/4CAD Group/4CAD administration/Reunions/meeting-nexus.md",
@@ -220,7 +278,6 @@
     "CESI/Formations/CESI single/Prise de notes.xmind",
     "CESI/Formations/CESI single/AUDIT.xmind",
     "CESI/Formations/CESI projets/Projet GROUP/brainstorm.md",
-    "4CAD/4CAD Group/4CAD administration/4CAD ordinateur.md",
     "StorytellerSuite/Templates/Notes/CampaignSessions",
     "StorytellerSuite/Templates/Notes/Books",
     "StorytellerSuite/Templates/Notes/CompendiumEntries",
@@ -228,11 +285,7 @@
     "StorytellerSuite/Templates/Notes/Scenes",
     "StorytellerSuite/Templates/Notes/Chapters",
     "StorytellerSuite/Templates/Notes/MagicSystems",
-    "datas/Jackson Walker/Les Chroniques du Marcheur/Vol.001 - Les Bas Fonds/Tracks/Global Timeline.md",
     "4CAD/4CAD Group/pièces jointes/att-elearning-img/att-dokeos/Pasted image 20250926122542.png",
-    "4CAD/4CAD Group/4CAD administration/mutuelle HENNER.md",
-    "4CAD/Sans titre.md",
-    "4CAD/Reflexion.md",
     "Sans titre.canvas",
     "4CAD/4CAD Group/4CAD Projets/projet-ALM/LMA1-attachments/att-projects/LMA-assets/LMA-schemas/sketchs/LMA-wireframes-ui.png",
     "4CAD/4CAD Group/4CAD Projets/projet-ALM/LMA1-attachments/att-projects/LMA-assets/LMA-schemas/sketchs/LMA-wireframes-ui-sketch1.png",

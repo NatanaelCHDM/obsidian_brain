@@ -18,12 +18,267 @@ Ara Canal
 ## SEMAINE 51  |  DU 14 AU 18/12/2026
 
 ### Vendredi 18 Décembre 2026
+
+
+En quoi est-ce que la recherche vectorielle va être une pluvalue dans un RAG ?
+
+1 diapo recherche vectorielle
+1 diapo docling et hybridchunker
+
+
+Parfait, je souhaiterais que tu rédiges un prompt pour demander à 4CAD Group design system qu'il me réalise un powerpoint avec deux diapositives, avec le design et selon la charte graphique de 4CAD Group,
+
+Diapositive 1 : présenter le fonctionnement et les avantages de la recherche vectorielle dans un RAG
+
+Diapositive 2 : présenter Docling et HybridChunker
+Les deux outils sont utilisés dans l'ingester (approches/4rag-ingester). Docling transforme les PDF en documents structurés. HybridChunker découpe ensuite ces documents en chunks pour l'indexation vectorielle.
+
+Docling : parsing des PDF
+
+La version déclarée est docling>=2.140.0 (pyproject.toml:16).
+
+Fichier principal : src/rag/docling_parser.py
+
+- create_converter() construit un DocumentConverter avec des PdfPipelineOptions :
+  - artifacts_path pointe vers models/docling. Les modèles (layout, tables, OCR) sont donc locaux et le fonctionnement est hors ligne.
+  - enable_remote_services=False : aucun appel réseau.
+  - do_ocr=False est commenté. L'OCR est donc actif par défaut.
+- parse_pdf() convertit un PDF en DoclingDocument. Il l'exporte avec export_to_dict() vers data/docling-json/<dataset>/<chemin>.docling.json.
+- parse_folder() parcourt récursivement data/pdfs/<dataset>. Avec parse_all=False, il ignore les PDF qui ont déjà un JSON.
+- parse_file() traite un seul fichier. api/server.py appelle parse_folder.
+- rag/load_models.py télécharge les modèles Docling dans models/docling avec download_models.
+- rag_common.py fixe DOCLING_RS_EP à cpu ou auto selon USE_ONLY_CPU. Cette variable choisit l'exécuteur du runtime, CPU ou GPU. Le même réglage existe dans app/src/common/app_common.py.
+
+Le parsing est séparé de l'ingestion. Le JSON Docling sert de cache intermédiaire : on peut re-chunker et ré-indexer sans reparser les PDF, ce qui est l'étape coûteuse.
+
+HybridChunker : découpage
+
+Définition : get_hybrid_chunker() dans src/common/rag_common.py:45 :
+HybridChunker(tokenizer=str(EMBEDDING_MODEL_PATH), max_tokens=512)
+Le tokenizer est celui du modèle d'embedding local (BGE-m3 d'après docs/architecture/approches.md). Les chunks respectent donc la limite de tokens du modèle réel, avec 512 tokens maximum.
+
+Utilisation : build_chunks() dans src/rag/ingest.py:92.
+
+HybridChunker combine deux stratégies :
+1. Il découpe d'abord selon la structure du document (sections, paragraphes, tableaux, listes).
+2. Il redécoupe les éléments trop longs pour respecter max_tokens. Il fusionne aussi les petits éléments voisins qui partagent les mêmes titres.
+
+Pour chaque chunk, le code produit deux textes :
+- chunker.contextualize(chunk) donne le texte avec les titres de section préfixés. Il est embeddé (embed_text).
+- chunk.text est le texte brut. Il est stocké dans le payload sous content.
+
+Le payload Qdrant contient aussi :
+- source : le chemin du PDF d'origine.
+- chunk_index : la position du chunk dans le document.
+- metadata.headings, metadata.pages et metadata.labels : les titres, les pages et les types d'éléments Docling.
+
+L'identifiant du point est un uuid5 de source#index, donc déterministe. Une ré-ingestion écrase les mêmes points au lieu de les dupliquer.
+
+Pipeline complet
+
+PDF  →  Docling (DocumentConverter)  →  .docling.json   (data/docling-json)
+     →  DoclingDocument.model_validate
+     →  remove_toc()      (supprime les éléments DOCUMENT_INDEX)
+     →  HybridChunker     (512 tokens, tokenizer BGE-m3)
+     →  embeddings (SentenceTransformer, batch de 64)
+     →  Qdrant            (+ export data/chunk/*.chunks.json pour inspection)
+
+remove_toc() est une étape propre au projet. Elle retire la table des matières, détectée par le label DOCUMENT_INDEX, avant le chunking. Sans cela, les lignes de sommaire pollueraient la recherche.
+
+Les points suivants sont à noter :
+- browse_json_files supprime puis recrée la collection Qdrant du dataset à chaque ingestion complète.
+- Les regex de détection de sommaire (TOC_TITLE_RE, DOT_LEADER_RE, etc.) sont définies dans ingest.py mais ne sont plus utilisées. Seul le label Docling compte aujourd'hui.
+- find_toc_items(doc) est appelée avec **detect_kwargs par remove_toc. La signature de find_toc_items n'accepte pas ces arguments. Cela échouerait si on en passait un.
+
+Je peux détailler le HOWTO.md de l'ingester (modifié dans ton working tree) ou proposer des réglages, comme max_tokens, do_ocr ou le nettoyage du code mort.
+
+
+Question, je suis passionné de worldbuilding, je souhaiterais pouvoir développer mon projet d'univers interconnecté sur une plateforme qui soit suffisamment maléable pour que je puisse intégrer une très grande quantitée de données, autrement dit une bdd qui puisse me servir sur différents plans, je souhaiterais pouvoir écrire toutes mes pensées, toutes mes idées, et surtout que ce soit disponible en ligne, est-ce que tu aurais des idées de plateformes pour présenter mon projet ?
+
+
+
 ### Jeudi 17 Décembre 2026
+
+
+La recherche vectorielle c'est ce qu'on ajoute
+
+- Rajouter de la métrique (une diapo avec les performances)
+- Diapo 5
+Les métriques issues du Benchmark, seraient l'occasion de pas faire peser le poids sur uniquement le design
+
+shanti.martinez@mailo.com
+
+
+
+``` prompt
+
+Génère moi un jeu de questions techniques sur les documents PDFs que tu as, je souhaite que les 
+les sources plus structurée, le numéro de page
+résultat en json
+string, bien structrée, 
+avec du texte en markdown, lisible par un lecteur, afin d'expliquer quel est l'objectif de chaque question
+
+Afin d'améliorer les tests, générer 5 nouveaux benchmarks de 10 questions chacun.
+
+Avec si possible 2 benchmarks avec les même questions, mais des réponses formulées différements.
+
+Nouveau format:
+
+JSON
+
+```
+{  "name": "2 Questions",  "questions": [    {      "number": 1,      "question": "Quelle est la charge nominale et la portée maximale du robot KUKA LBR iiwa 7 R800 ?",      "expected_answer": "La charge nominale du robot KUKA LBR iiwa 7 R800 est de 7 kg et sa portée maximale est de 800 mm.",      "source": ""    },    {      "number": 2,      "question": "Quelle est la pression maximale de fonctionnement autorisée pour le robot KUKA LBR iiwa 50 R1000 ?",      "expected_answer": "Aucune information concernant un modèle LBR iiwa 50 R1000 n'a été trouvée dans la documentation disponible.",      "source": ""    }  ]}
+```
+
+Pour les sources, essayer d'avoir un format plus structuré:
+
+JSON
+
+```
+{  "documents": [{    "name": "doc1",    "sections": [{      "name": "titre",      "pages": [20,21]    }]  }]}
+```
+
+ou dans un format texte de ce genre:
+
+- Document 1 - Chapitre 12 - Pages 15,16 / Document 2 - Chapitre 3 - Pages 18
+
+```
+
+
+
+Moins de régulation
+son héro : Korée du Sud, Moins de réglementation de l'état
+69h semaine
+
+Tout ce qui protège le locataire ça s'envole
+Il supprimera la culture de la précaution, le principe de responsabilitée
+Il ne dit rien de nouveau, toutes ces idées se sont déjà prit des murs
+
+---
+
+Point suivi
+
+
+
+
+---
+
+La facturation
+
+DA : Demande d'Achat
+BL Bon de Livraison
+FCIN : 
+
+Latecoère
+Milestone
+PV
+
+Brave
+
+
+
+
+
+
+
 ### Mercredi 16 Décembre 2026
+La partie OCR qui prend le plus de temps
+
+
+Essaie de suivre cette analogie :
+- Iron Man peut être associé à Hephaistos, une personne à part qui construit, peut importe que le monde le renie il vit avec un poids sur les épaules mais quoi qu'il arrive il frappe, il forge, il construit
+- Captain America peut être associé à Ulysse, le soldat qui ne perd jamais espoir, qui a mis plus d'une décénie pour retrouver celle qui l'aime, qui a enchainé les combats les uns après les autres sans se reposer
+- Thor : alors lui pas la moindre idée
+
+J'aimerais créer mon propre super héros :
+- Overdrive pourrais être associé à Icarus, je voudrais que ce soit une héroine qui a toujours cru agir pour la bonne cause en devenant leader du marché de pétrole à travers le monde, qui voulait atteindre le soleil et s'est brûlée (a eu un accident qui l'a amputée)
+- Firewatch pourrait être associée à Prométhée, ce sera une femme qui fera tout ce qui est en son pouvoir pour protéger les innocents, qui sera puni et sera forcée d'agir avec ruse
+- Raijin-man Atlas
+
+
+Overdrive : Dédale/Icarus
+Firewatch : Persée
+Raijin-man : Prométhée
+Tatum : Diomède
+
+veut racheter tous ses péchés
+veut protéger tout le monde
+veut trouver qui il est (veut oublier les morts)
+
+
+Il a ajouté une bibliothèque de dataset via l'interface
+Est-ce que je serait capable d'ajouter
+
+Demander à l'IA d'ajouter des documents, ajouter une bibliothèque, je souhaite manipuler et créer des datasets, avoir la possibilité de configurer le dataset
+
+Architecture Arc42
+
+SWOT
+Strenght (avantages)
+Weakness (limite)
+Opportunities (perspectives)
+- générer des schéma
+Threats (dangers)
+
+
+
+
 ### Mardi 15 Décembre 2026
-### Lundi 14 Décembre 2026
 
 /!\ Commencer par lire les documents tuteur d'ana Paula
+
+
+Pourquoi
+Où
+Comment
+Quoi
+Quand
+Qui
+
+
+Why
+Where
+How
+What
+When
+Who
+
+
+3 used cases
+- on travaille sur le 2e
+
+1 Use Case : récupérer la donnée des tableaux excels (trad python)
+2 Use Case : intérroger les app métier
+3 Use Case : créer de la documention à partir de la documentation ancienne (refontes)
+
+L'interface ne permet pas d'avoir une vision One Shot
+Aggrégé les différentes métriques
+
+Revoir si jamais il y a une redondance ou pas
+Transformer ça en powerpoint
+
+Copilot
+
+
+
+Readme
+1. Docker build les images
+2. Docker compose build
+3. Docker compose up
+4. Uv sync
+5. Uv run streamlit
+
+
+Générer une diapo Corporate
+
+Modèle il va tourner en local ou en public
+
+Extension chrome
+Qwen-
+
+
+### Lundi 14 Décembre 2026
+
 
 Rédige-moi une explication en Markdown pour expliquer comment intégrer de nouveaux fichiers dans le projet 4RAG
 dans l'ordre il faut vérifier que tout à bien été exécuté
@@ -1718,8 +1973,11 @@ Si jamais je pose une question à l'oral, je note
 
 30min : 0,0625
 60min : 0,125
+3h : 0,375
 1j-30min : 0,9375
 1j-60min : 0,875
+
+0,625
 
 Projet Interne - Sujet IA : 4RAG
 1-1 avec Aurore
