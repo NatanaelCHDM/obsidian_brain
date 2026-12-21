@@ -29,6 +29,8 @@
 | Projet : LAT s21       | [[2026-09-15 - Standup LAT s21]]                                 | 2026-09-15 | Standup |
 |                        | [[2026-12-09 - point FY27]]                                      |            |         |
 |                        | [[2026-12-10 - Point Tutorat]]                                   |            |         |
+|                        | [[Bilan Annuel]]                                                 |            |         |
+|                        | [[EA - 2026]]                                                    |            |         |
 
 
 

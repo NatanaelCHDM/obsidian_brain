@@ -1,4 +1,6 @@
 
+
+
 # Rappel GIT
 ```bash
 git status
@@ -12,8 +14,23 @@ git rebase origin/feat/benchmark
 git branch
 git checkout <branch>
 
+# 1. Récupérer l'état réel du distant
+git fetch origin
 
+# 2. Vérifier les divergences
+git rev-list --left-right --count main...origin/main
+
+# 3. Sauvegarder l'ancien état distant
+git push origin origin/main:refs/heads/backup/main-before-overwrite
+
+# 4. Écraser le distant avec ton local
+git push --force-with-lease origin main
+
+# 5. Vérifier la synchronisation
+git fetch origin
+git status
 ```
+
 
 # Récupérer les modifs
 

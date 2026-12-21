@@ -336,6 +336,135 @@
       "startTime": "2026-12-14T07:50:42.455Z",
       "endTime": "2026-12-14T07:51:38.984Z",
       "wordsWritten": 28584
+    },
+    {
+      "id": "writing-1797839182503-z05iwg",
+      "startTime": "2026-12-21T07:46:22.503Z",
+      "endTime": "2026-12-21T07:50:39.190Z",
+      "wordsWritten": 754
+    },
+    {
+      "id": "writing-1797839786030-jq3171",
+      "startTime": "2026-12-21T07:56:26.030Z",
+      "endTime": "2026-12-21T07:56:30.083Z",
+      "wordsWritten": 994
+    },
+    {
+      "id": "writing-1797840460356-1m7usr",
+      "startTime": "2026-12-21T08:07:40.356Z",
+      "endTime": "2026-12-21T08:08:21.778Z",
+      "wordsWritten": 39
+    },
+    {
+      "id": "writing-1797840501826-f0pw65",
+      "startTime": "2026-12-21T08:08:21.826Z",
+      "endTime": "2026-12-21T08:08:51.191Z",
+      "wordsWritten": 1112
+    },
+    {
+      "id": "writing-1797840531281-qd5jkq",
+      "startTime": "2026-12-21T08:08:51.281Z",
+      "endTime": "2026-12-21T08:09:22.089Z",
+      "wordsWritten": 28892
+    },
+    {
+      "id": "writing-1797840562111-j0a6d1",
+      "startTime": "2026-12-21T08:09:22.111Z",
+      "endTime": "2026-12-21T08:21:07.943Z",
+      "wordsWritten": 23,
+      "filesEdited": [
+        "4CAD/4CAD Group/Hebdomadaires.md"
+      ]
+    },
+    {
+      "id": "writing-1797841308951-7w1lik",
+      "startTime": "2026-12-21T08:21:48.951Z",
+      "endTime": "2026-12-21T08:22:07.952Z",
+      "wordsWritten": 0
+    },
+    {
+      "id": "writing-1797841330951-0r4ria",
+      "startTime": "2026-12-21T08:22:10.951Z",
+      "endTime": "2026-12-21T08:22:24.208Z",
+      "wordsWritten": 0
+    },
+    {
+      "id": "writing-1797841884417-speyjy",
+      "startTime": "2026-12-21T08:31:24.417Z",
+      "endTime": "2026-12-21T08:31:32.606Z",
+      "wordsWritten": 0,
+      "filesEdited": [
+        "4CAD/4CAD Group/4CAD administration/4CAD Group.md"
+      ]
+    },
+    {
+      "id": "writing-1797841892702-vs75uh",
+      "startTime": "2026-12-21T08:31:32.702Z",
+      "endTime": "2026-12-21T08:31:45.220Z",
+      "wordsWritten": 5,
+      "filesEdited": [
+        "4CAD/4CAD Group/4CAD administration/admin_nexus.md"
+      ]
+    },
+    {
+      "id": "writing-1797842096318-hsinxd",
+      "startTime": "2026-12-21T08:34:56.318Z",
+      "endTime": "2026-12-21T08:35:16.248Z",
+      "wordsWritten": 0,
+      "filesEdited": [
+        "4CAD/4CAD Group/4CAD administration/admin_nexus.md"
+      ]
+    },
+    {
+      "id": "writing-1797842116334-0f4s1k",
+      "startTime": "2026-12-21T08:35:16.334Z",
+      "endTime": "2026-12-21T08:35:18.923Z",
+      "wordsWritten": 29
+    },
+    {
+      "id": "writing-1797842143489-y3db4x",
+      "startTime": "2026-12-21T08:35:43.489Z",
+      "endTime": "2026-12-21T08:37:25.391Z",
+      "wordsWritten": 15,
+      "filesEdited": [
+        "4CAD/4CAD Group/4CAD administration/meeting-nexus.md"
+      ]
+    },
+    {
+      "id": "writing-1797842253779-oh6zqh",
+      "startTime": "2026-12-21T08:37:33.779Z",
+      "endTime": "2026-12-21T08:50:40.032Z",
+      "wordsWritten": 45,
+      "filesEdited": [
+        "4CAD/4CAD Group/Hebdomadaires.md"
+      ]
+    },
+    {
+      "id": "writing-1797843057497-txna9m",
+      "startTime": "2026-12-21T08:50:57.497Z",
+      "endTime": "2026-12-21T10:10:04.853Z",
+      "wordsWritten": 15,
+      "filesEdited": [
+        "4CAD/4CAD Group/Hebdomadaires.md"
+      ]
+    },
+    {
+      "id": "writing-1797847804898-5ko3pn",
+      "startTime": "2026-12-21T10:10:04.898Z",
+      "endTime": "2026-12-21T10:40:05.005Z",
+      "wordsWritten": 225,
+      "filesEdited": [
+        "datas/New Year.md"
+      ]
+    },
+    {
+      "id": "writing-1797859787569-bl6upd",
+      "startTime": "2026-12-21T13:29:47.569Z",
+      "endTime": "2026-12-21T13:38:07.967Z",
+      "wordsWritten": 212,
+      "filesEdited": [
+        "datas/New Year.md"
+      ]
     }
   ],
   "trackWritingSessions": false,
@@ -408,6 +537,15 @@
       "wordsWritten": 28584,
       "wordsDeleted": 0,
       "netWords": 28584,
+      "timeSpent": 0,
+      "scenesEdited": [],
+      "goalMet": true
+    },
+    {
+      "date": "2026-12-21",
+      "wordsWritten": 32360,
+      "wordsDeleted": 1939,
+      "netWords": 30421,
       "timeSpent": 0,
       "scenesEdited": [],
       "goalMet": true

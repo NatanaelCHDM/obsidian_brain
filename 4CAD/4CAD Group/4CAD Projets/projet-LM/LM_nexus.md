@@ -45,7 +45,7 @@ Livrable
         - **Diagramme_init_Gantt.pdf**
         - **Analyse_risques.pdf**
     - Suivi
-        - [[Hebdomadaires]]
+        - [[Hebdomadaire]]
         - **Diagramme_suivi_Gantt.pdf**
         - **Cartographie_fonctionnelle.pdf**
 - Développement

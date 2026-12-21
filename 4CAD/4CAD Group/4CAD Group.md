@@ -1,5 +1,7 @@
-[[Hebdomadaires]]
+[[Hebdomadaire]]
 [[Starterpacks]]
+
+
 # Entreprise 4CAD Group
 
 - [[admin_nexus]]

@@ -15,6 +15,36 @@ https://gitlab.com/4cad-group/delivery/data/internal/poc/heritage
 
 Ara Canal
 
+## SEMAINE 52  |  DU 21 AU 23/12/2026
+
+### Mercredi 23 Décembre 2026
+
+
+### Mardi 22 Décembre 2026
+
+
+### Lundi 21 Décembre 2026
+
+échanger avec Jason, vendredi aprem
+- idée : séparer le projet sous forme de couches
+
+Utiliser un claude pour designer une interface
+Une interface qui te permette de benchmarker
+
+Lui donner accès à mon git et de faire une maquette
+
+quels sont les points demandés
+
+Depuis zéro, page blanche
+spécifié correctement le premier jet
+On repart sur la charte graphique
+
+
+
+
+
+
+
 ## SEMAINE 51  |  DU 14 AU 18/12/2026
 
 ### Vendredi 18 Décembre 2026
@@ -323,7 +353,7 @@ Alimentation on voit ensuite le temps
 
 Je dois pouvoir présenter ce projet 4RAG, quel serait la bonne approche pour présenter ce projet de façon concise, pas uniquement l'aspect technique
 
-[[4ARG presentation plan]]
+[[4RAG presentation plan]]
 
 ## SEMAINE 50  |  DU 07 AU 11/12/2026
 

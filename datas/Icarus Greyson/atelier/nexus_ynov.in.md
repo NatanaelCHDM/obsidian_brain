@@ -15,7 +15,7 @@
 
 - [[web front]]
 - [[datas/Isaac Nowill/Méthode/Projet/conception]]
-- [[git]]
+- [[4CAD/4CAD Group/4CAD connaissances/GIT]]
 - [[focus soft skills]]
 - [[Isaac Nowill/axis to clean/Learning/Focus/focus-IA-B3/axis_ia]]
 - [[focus pp apc]]

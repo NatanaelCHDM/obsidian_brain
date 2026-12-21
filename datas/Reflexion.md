@@ -1,5 +1,5 @@
 
-# Exupery
+# Lithia
 
 - Comment choisir sa vie ? son passé ?
 
@@ -10,6 +10,7 @@
 	- Autre idée, Invincible (Invincible - Prime Video): au moment où elle se fait casser la figure elle fuit et promet de revenir se venger ? START : elle descend d'une lignée de gobelins aux capacitées hors du communs, famille aimante, jusqu'au jour où elle est en âge de connaitre le secret de la famille, elle trouve ce secret insupportable, sa mère la bât.... mouais bof
 	- Et si on reproduisait le passé de Zuko (Avatar The Last Airbender): On demande au père de sacrifier un de ses enfants, Exu y passe .... mouais bof
 	- Alastor (Hazbin Hotel) alors : Il a fait de mauvaises choses, pour être sûr d'avoir du pouvoir il a été prévoyant.... mouais bof
+	- Autre passée que je connaisse : fratrie nombreuse, elle est la troisième sur cinq
 - On va essayer de revenir à l'étape d'avant, qu'est-ce que je veux retrouver concretement chez ce personnage ? 
 - Je veux que l'histoire démarre avec un personnage qui s'est absenté mystérieusement pendant longtemps, et qu'il revienne avec une colère qui a eu le temps de murir et de se renforcer, mais il faut que j'arrive à l'exprimer avec des mots plus simples :
 - Il me faut expliquer :
@@ -27,6 +28,7 @@
 		- un mari 
 		- un allié qui souhaitait la même chose, qui est mort
 		- elle s'est endetté au-près d'un autre méchant, des pouvoirs incommensurables mais elle a fait un pacte avec le diable
+
 
 Il me faut un nom suffisament original
 Quartz

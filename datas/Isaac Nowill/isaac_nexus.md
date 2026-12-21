@@ -49,7 +49,7 @@
 
 # Outils
 [[datas/Isaac Nowill/Outils/docker desktop]]
-[[git]]
+[[datas/Isaac Nowill/Outils/git]]
 [[latex]]
 [[linux]]
 [[mermaid]]

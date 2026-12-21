@@ -57,14 +57,14 @@ C:\Users\nchereaudemedina\OneDrive - 4CAD SOLUTIONS OUEST\Bureau\freemaker\test_
 - [[Loutres Lunaires]] *(08/10/2026 10:36:48)*
 - [[Sr Belairo]] *(08/10/2026 10:26:50)*
 - [[Arlo Kyna]] *(08/10/2026 10:24:35)*
-- [[Adonis]] *(08/10/2026 10:17:49)*
+- [[datas/Jackson Walker/Les Chroniques du Marcheur/Worldbuilding/Adonis]] *(08/10/2026 10:17:49)*
 - [[Dagobert]] *(07/10/2026 14:24:00)*
 - [[Reif Eisenblum]] *(07/10/2026 14:20:49)*
 - [[Kaleb]] *(07/10/2026 12:15:38)*
 - [[Matthieu]] *(07/10/2026 12:13:04)*
 - [[Laila]] *(07/10/2026 12:12:47)*
 - [[Jacob]] *(07/10/2026 12:12:13)*
-- [[Jackson]] *(07/10/2026 12:12:04)*
+- [[datas/Jackson Walker/Les Chroniques du Marcheur/Worldbuilding/Jackson]] *(07/10/2026 12:12:04)*
 - [[Apollinaire]] *(07/10/2026 12:10:10)*
 
 *This list contains 21 files and was last updated on 13/10/2026 14:03:31*
