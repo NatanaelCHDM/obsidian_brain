@@ -26,11 +26,11 @@
 
 # Projects
 
-| Nom du Projet       | Trigramme               | Description | Date       |
-| ------------------- | ----------------------- | ----------- | ---------- |
-| Web Front Avancé    | [[WFA]]                 |             | 05-01-2026 |
-| Développement d'API | [DAP](DAP_readme.md)    |             | 21-10-2025 |
-| Y-Days Blendora     | [BLE](test5/datas/Johnny%20Blaze/project-BLE-script/BLE_readme.jb.md) |             | 22-10-2025 |
+| Nom du Projet       | Trigramme | Description | Date       |
+| ------------------- | --------- | ----------- | ---------- |
+| Web Front Avancé    | [[WFA]]   |             | 05-01-2026 |
+| Développement d'API |           |             | 21-10-2025 |
+| Y-Days Blendora     |           |             | 22-10-2025 |
 
 
 # Sources

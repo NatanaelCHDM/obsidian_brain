@@ -227,10 +227,8 @@ Cors policy, whitelister les clients
 ## 🔗 Liens internes
 > Liens vers concepts / fiches Isaac Nowill
 
-- [[template_obs_class.in]]
-- [1 - Contenu du Cours](focus%20dev%20api%201%20cours.md)	
-- [2 - TP collectifs](class_api_2_tp.md)
-- [3 - Projet API Fil Rouge](DAP_readme.md)
+
+
 
 
 ---
@@ -378,7 +376,6 @@ Les tâches
 2 - Module Service
 3 - Module Contrôleur 
 
-[[todoapp_repository]]
 
 
 https://expressjs.com/en/starter/generator.html
@@ -685,11 +682,7 @@ cette commande je l'éffectue à quel niveau du projet ? à la racine ?
 # Links
 
 
-[[Isaac Nowill/folders to clean/Focus/axis-git.in]]
 
-[[Isaac Nowill/folders to clean/Focus/axis-.env]]
-
-[[Isaac Nowill/folders to clean/Focus/axis-server]]
 # FAQ
 
 

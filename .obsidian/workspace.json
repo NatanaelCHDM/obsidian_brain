@@ -4,124 +4,46 @@
     "type": "split",
     "children": [
       {
-        "id": "0ad33837680c5685",
-        "type": "split",
+        "id": "8ecad94c7d30a925",
+        "type": "tabs",
+        "dimension": 33.96099529253531,
         "children": [
           {
-            "id": "c32821c3642e7181",
-            "type": "tabs",
-            "dimension": 19.379844961240313,
-            "children": [
-              {
-                "id": "0285eb4a008832d2",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "4CAD/4CAD Group/Hebdomadaires.md",
-                    "mode": "source",
-                    "source": false
-                  },
-                  "icon": "lucide-file",
-                  "title": "Hebdomadaires"
-                }
+            "id": "aed010cf570ff39f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "README.md",
+                "mode": "source",
+                "source": false
               },
-              {
-                "id": "5dda768855a5287d",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "Sans titre 3.md",
-                    "mode": "source",
-                    "source": false
-                  },
-                  "icon": "lucide-file",
-                  "title": "Sans titre 3"
-                }
-              },
-              {
-                "id": "6e1bf17902a413c2",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "4CAD/4CAD Group/Hebdomadaires.md",
-                    "mode": "source",
-                    "source": false
-                  },
-                  "icon": "lucide-file",
-                  "title": "Hebdomadaires"
-                }
-              },
-              {
-                "id": "326ed9e2d4660677",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "datas/alimentation.md",
-                    "mode": "source",
-                    "source": false
-                  },
-                  "icon": "lucide-file",
-                  "title": "alimentation"
-                }
-              },
-              {
-                "id": "dab3bede5b338298",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "4CAD/4CAD Group/4CAD administration/meeting-nexus.md",
-                    "mode": "source",
-                    "source": false
-                  },
-                  "icon": "lucide-file",
-                  "title": "meeting-nexus"
-                }
-              },
-              {
-                "id": "55f7458d9263280e",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "4CAD/GIT.md",
-                    "mode": "source",
-                    "source": false
-                  },
-                  "icon": "lucide-file",
-                  "title": "GIT"
-                }
-              }
-            ],
-            "currentTab": 4
-          },
-          {
-            "id": "1ad99cae4732d1bd",
-            "type": "tabs",
-            "dimension": 80.62015503875969,
-            "children": [
-              {
-                "id": "375d9ee9a622eb5b",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "datas/New Year.md",
-                    "mode": "source",
-                    "source": false
-                  },
-                  "icon": "lucide-file",
-                  "title": "New Year"
-                }
-              }
-            ]
+              "icon": "lucide-file",
+              "title": "README"
+            }
           }
-        ],
-        "direction": "horizontal"
+        ]
+      },
+      {
+        "id": "cd2e615599c0003e",
+        "type": "tabs",
+        "dimension": 66.0390047074647,
+        "children": [
+          {
+            "id": "c7925fb9ab99dca8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "datas/Rory Mallory/Rory Mallory.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Rory Mallory"
+            }
+          }
+        ]
       }
     ],
     "direction": "vertical"
@@ -180,7 +102,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 256.5
+    "width": 389.5
   },
   "right": {
     "id": "acd4502359a954db",
@@ -278,44 +200,45 @@
       "storyteller-suite:Apply template to story": false
     }
   },
-  "active": "375d9ee9a622eb5b",
+  "active": "aed010cf570ff39f",
   "lastOpenFiles": [
-    "datas/New Year.md",
-    "4CAD/4CAD Group/Hebdomadaire.md",
-    "4CAD/4CAD Group/4CAD administration/meeting-nexus.md",
-    "4CAD/4CAD Group/4CAD administration/4CAD ordinateur.md",
-    "4CAD/4CAD Group/4CAD administration/admin_nexus.md",
-    "4CAD/4CAD Group/4CAD administration/4CAD Group.md",
-    "4CAD/4CAD Group/4CAD Group.md",
-    "datas/Jackson Walker/Les Chroniques du Marcheur/Worldbuilding/_templates/_traits_caracters.md",
-    "datas/Jackson Walker/Les Chroniques du Marcheur/Worldbuilding/_templates/_template.md",
-    "datas/Jackson Walker/Les Chroniques du Marcheur/Worldbuilding/_templates/_questions.md",
-    "datas/Jackson Walker/D'écume et de Cendres/Brainstom.md",
-    "4CAD/4CAD Group/4CAD Projets/projet-4RAG/présentation/4RAG presentation plan.md",
-    "4CAD/4CAD Group/4CAD administration/Reunions/EA - 2026.md",
-    "4CAD/4CAD Group/4CAD Projets/projet-4RAG/présentation",
-    "4CAD/4CAD Group/4CAD Projets/projet-4RAG",
-    "4CAD/4CAD Group/4CAD administration/Reunions/Bilan Annuel.md",
-    "4CAD/4CAD Group/4CAD Projets/projet-4RAG/présentation/présentation_4RAG.md",
-    "4CAD/4CAD Group/4CAD Projets/projet-4RAG/présentation/présentation_4RAG_2.md",
-    "4CAD/4CAD Group/4CAD Projets/projet-4RAG/présentation/présentation_RAG_3.md",
-    "4CAD/4CAD Group/4CAD Projets/projet-4RAG/présentation/présentation_4RAG_prompt.md",
-    "Sans titre 4.md",
-    "datas/alimentation.md",
-    "4CAD/4CAD Group/4CAD administration/Reunions/2025-10 Octobre/Groups",
-    "4CAD/4CAD Group/4CAD administration/Reunions/2025-10 Octobre/Scenes",
-    "4CAD/4CAD Group/4CAD administration/Reunions/2025-10 Octobre/Chapters",
-    "4CAD/4CAD Group/4CAD administration/Reunions/2025-10 Octobre/References",
-    "4CAD/4CAD Group/4CAD administration/Reunions/2025-10 Octobre/Items",
-    "4CAD/4CAD Group/4CAD administration/Reunions/2025-10 Octobre/Events",
-    "4CAD/4CAD Group/4CAD administration/Reunions/2025-10 Octobre/Locations",
-    "4CAD/4CAD Group/4CAD administration/Reunions/2025-10 Octobre/Characters",
-    "4CAD/4CAD Group/4CAD connaissances/Installation.md",
-    "datas/Logement.md",
-    "datas/Playlists.md",
-    "4CAD/4CAD Group/4CAD connaissances/kantata.md",
-    "datas/Reflexion.md",
-    "4CAD/4CAD Group/4CAD connaissances/veille-tech serveur mcp.md",
+    "datas/Jackson Walker/Les Chroniques du Marcheur/Worldbuilding/WORLD Walker Chronicles.md",
+    "datas/Jackson Walker/D'écume et de Cendres/WORLD D'ecume et de cendres.md",
+    "datas/Jackson Walker/D'écume et de Cendres/D'ecume et de cendres - biodiversarium.md",
+    "datas/Jackson Walker/D'écume et de Cendres/D'ecume et de cendres - Personnages.md",
+    "datas/Jackson Walker/D'écume et de Cendres/D'ecume et de cendres - brainstorm.md",
+    "datas/Jackson Walker/Reflexion.md",
+    "datas/Jackson Walker/Jackson Walker.md",
+    "datas/Jackson Walker/Scenario 1/z - a ranger.md",
+    "datas/Jackson Walker/Scenario 1/valkerra - bio.md",
+    "datas/Jackson Walker/Scenario 1/valkerra - atlas.md",
+    "datas/Jackson Walker/Scenario 1/SOMMAIRE.md",
+    "datas/Jackson Walker/Scenario 1/bac à sable.md",
+    "datas/Jackson Walker/Scenario 1/atelier - Page zéro.md",
+    "datas/Jackson Walker/Scenario 1/atelier - idées de situations compliquées.md",
+    "datas/Jackson Walker/Scenario 1/atelier - idées de passions.md",
+    "datas/Jackson Walker/Scenario 1/atelier - 2.md",
+    "datas/Jackson Walker/Scenario 1/atelier - 1.md",
+    "datas/Jackson Walker/Scenario 1/valkerra - almanach.md",
+    "datas/Isaac Nowill/ressources.md",
+    "datas/Icarus Greyson/ressources.md",
+    "CESI/CESI.md",
+    "datas/Rory Mallory/Rory Mallory.md",
+    "datas/Rory Mallory/remarques/remarque - vagabonde.md",
+    "datas/Aleksander Greyson/Aleksander Greyson.md",
+    "datas/Aleksander Greyson/poems_nexus.md",
+    "datas/Damon Alvaro/Damon Alvaro.md",
+    "datas/Rory Mallory/des choses à dire/Sans titre",
+    "datas/Rory Mallory/des choses à dire",
+    "datas/Rory Mallory/experiences de pensées",
+    "datas/Jackson Walker/vol 1.xmind",
+    "datas/Jackson Walker/Atlas.xmind",
+    "datas/Johnny Blaze/dossiers YNOV/project B3 RAPPORT/assets B3 RAPPORT/Pasted image 20260304133050.png",
+    "datas/Johnny Blaze/dossiers YNOV/project B3 RAPPORT/assets B3 RAPPORT",
+    "datas/Johnny Blaze/dossiers YNOV/project B3 RAPPORT/cadre B3 RAPPORT/Sans titre",
+    "datas/Johnny Blaze/dossiers YNOV/project B3 RAPPORT/cadre B3 RAPPORT",
+    "datas/Johnny Blaze/dossiers YNOV/project B3 RAPPORT/redactions B3 RAPPORT/par section",
+    "datas/Johnny Blaze/dossiers YNOV",
     "Pasted image 20261214144256.png",
     "4CAD/4CAD Group/pièces jointes/att-elearning-img/att-dokeos/Pasted image 20250926122542.png",
     "Sans titre.canvas",
@@ -326,7 +249,6 @@
     "4CAD/4CAD Group/4CAD Projets/projet-ALM/LMA1-attachments/att-projects/LMA-assets/LMA-schemas/sketchs/LMA-diag-sequence-sketch2.png",
     "4CAD/4CAD Group/4CAD Projets/projet-ALM/LMA1-attachments/att-projects/LMA-assets/LMA-schemas/sketchs/LMA-diag-sequence-sketch1.png",
     "4CAD/4CAD Group/4CAD Projets/projet-ALM/LMA1-attachments/att-projects/LMA-assets/LMA-schemas/sketchs/LMA-diag-contexte-sketch1.png",
-    "4CAD/4CAD Group/4CAD Projets/projet-ALM/LMA1-attachments/att-projects/LMA-assets/LMA-schemas/sketchs/LMA-diag-contexte-sketch2.png",
     "P6-4CAD-IOT/p6-administration/p6-reunions/P6.canvas",
     "To Clean/Sans titre.canvas",
     "4CAD Group/Politics/Intégration/Sans titre.canvas",

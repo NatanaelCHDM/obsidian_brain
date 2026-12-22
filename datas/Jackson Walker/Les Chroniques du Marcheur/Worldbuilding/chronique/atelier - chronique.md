@@ -1,27 +1,27 @@
 
-| _id_ | Volume | Titre          | Thèmes               | Link            |
-| ---- | ------ | -------------- | -------------------- | --------------- |
-| 1    | V.001  | Undergrounds   | Trolls et gobelins   | [[v001_nexus]]  |
-| 2    | V.002  | Coliseum       | Gladiateur fantôme   | [[v002_nexus]]  |
-| 3    | V.003  |                | Plante Mutante       |                 |
-| 4    | V.004  |                | Dragons              |                 |
-| 5    | V.005  | Insecticides   | Société d'insectes   | [[v005_nexus]]  |
-| 6    | V.006  | Indiscrets     | Le Casse du siècle   | [[v006_nexus]]  |
-| 7    | V.007  |                | Leprechaun           |                 |
-| 8    | V.008  |                | Monstre Mignon       |                 |
-| 9    | V.009  |                | Sorciers du passé    |                 |
-| 10   | V.010  | Genesia        | La bible             | [[v010_nexus]]  |
-| 11   | V.011  |                | Génie de la lampe    |                 |
-| 12   | V.012  |                | Grenouille amoureuse |                 |
-| 17   | V.017  | Unstoppable    | Super-héros          | [[v017_nexus]]  |
-| 26   | V.026  | Lupus Whispers | Jeu video            | [[v026_nexus]]] |
-| 27   | V.027  | Bermudas       | Pirates              | [[v027_nexus]]  |
-| 33   | V.033  | Shinobi        | ninjas               | [[v033_nexus]]  |
-| 35   | V.035  |                | mutants et cirque    | [[v035_nexus]]  |
-| 37   | V.037  | Excelsior      | Dieux                | [[v037_nexus]]  |
-| 38   | V.038  | Totems         | monstre mystiques    | [[v038_nexus]]  |
-| 89   | V.089  | Agencia        | Agents secrets       | [[v089_nexus]]  |
-| 97   | V.097  | Fiestas        | Festivités           | [[v097_nexus]]  |
+| _id_ | Volume | Titre          | Thèmes               | Link           |
+| ---- | ------ | -------------- | -------------------- | -------------- |
+| 1    | V.001  | Undergrounds   | Trolls et gobelins   | [[v001_nexus]] |
+| 2    | V.002  | Coliseum       | Gladiateur fantôme   | [[v002_nexus]] |
+| 3    | V.003  |                | Plante Mutante       |                |
+| 4    | V.004  |                | Dragons              |                |
+| 5    | V.005  | Insecticides   | Société d'insectes   | [[v005_nexus]] |
+| 6    | V.006  | Indiscrets     | Le Casse du siècle   | [[v006_nexus]] |
+| 7    | V.007  |                | Leprechaun           |                |
+| 8    | V.008  |                | Monstre Mignon       |                |
+| 9    | V.009  |                | Sorciers du passé    |                |
+| 10   | V.010  | Genesia        | La bible             | [[v010_nexus]] |
+| 11   | V.011  |                | Génie de la lampe    |                |
+| 12   | V.012  |                | Grenouille amoureuse |                |
+| 17   | V.017  | Unstoppable    | Super-héros          | [[v017_nexus]] |
+| 26   | V.026  | Lupus Whispers | Jeu video            | [[v026_nexus]] |
+| 27   | V.027  | Bermudas       | Pirates              | [[v027_nexus]] |
+| 33   | V.033  | Shinobi        | ninjas               | [[v033_nexus]] |
+| 35   | V.035  |                | mutants et cirque    | [[v035_nexus]] |
+| 37   | V.037  | Excelsior      | Dieux                | [[v037_nexus]] |
+| 38   | V.038  | Totems         | monstre mystiques    | [[v038_nexus]] |
+| 89   | V.089  | Agencia        | Agents secrets       | [[v089_nexus]] |
+| 97   | V.097  | Fiestas        | Festivités           | [[v097_nexus]] |
 
 
 Volume 001 - Les Gobelins des égouts

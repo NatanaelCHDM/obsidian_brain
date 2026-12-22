@@ -1112,4 +1112,67 @@ Vodakya
 
 Dovakya
 
-
+Acrossal
+- Localisation : Fosse des mariannes
+- Inspiration : The Void - LOL
+- Description : faille interdimensionnelle, ouverture vers d'autres dimensions
+Capitol
+- Localisation : USA
+- Inspiration : Noxus - LOL
+- Description : Tourne autour du tournois de combattants (Hunger Games)
+Coeur de Dall
+- Localisation : sous le manteau terrestre
+- Inspiration : Le Marché des Trolls - Trollhunter Tales of arcadia
+- Description : Guerre entre deux titans (Megatron et Optimus Prime)
+Djaori
+- Localisation : Nigeria / Congo
+- Inspiration : Ionia - LOL
+- Description : Un ennemie surpuissant qui cherche les secrets de la force (Kung Fu Panda)
+Esmalto
+- Localisation : Brésil
+- Inspiration : Ixtaal - LOL
+- Description : Tu kiff ta life dans l'illégalité (Fast and Furious)
+Frelheim
+- Localisation : Antarctique
+- Inspiration : Freljord - LOL
+- Description : Gueguerres entre les camps au lieu de s'occuper du mur (GoT)
+Pyreneos
+- Localisation : La chaîne des Pyrénées
+- Inspiration : Zaun - LOL
+- Description : Veulent vaincre la ville (Nightcity, Arasaka)
+Galileo
+- Localisation : Lune
+- Inspiration : jsp
+- Description : observatoire qui sert à amener les intrigues intergalactiques
+Galwoods
+- Localisation : UK
+- Inspiration : Bandle - LOL
+- Description : tous les peuples veulent la montagne au trésor (Seigneur des Anneaux)
+Golf de Caldera
+- Localisation : Golf du Mexique
+- Inspiration : Bilgewater - LOL
+- Description : Tout tourne autour des cartels (Salazar, le tueur de pirates)
+Mont Landar
+- Localisation : Himalaya
+- Inspiration : Mont Targon - LOL
+- Description : Découverte d'un peuple de géants (Yeti & Cie)
+Neokyto
+- Localisation : Japon, Tokyo
+- Inspiration : Piltover - LOL, Nightcity - Cyberpunk Edgerunner
+- Description : ville du progrès, consumée par la cupidité de l'homme
+Panorama
+- Localisation : Atmosphère
+- Inspiration : Metrocity - Astroboy
+- Description : monde solarpunk, Vivre en Harmonie (Avatar)
+Rakham
+- Localisation : Sahara
+- Inspiration : Shurima - LOL
+- Description : villes riches, inégalités et peuples oubliés
+Recif Damoa
+- Localisation : Océanie
+- Inspiration : Les îles obscures - LOL
+- Description : Acceuil d'extraterrestres (Lilo et Stitch)
+Vokadya
+- Localisation : Russie
+- Inspiration : Demacia - LOL
+- Description : Héros et Symboles (MCU)

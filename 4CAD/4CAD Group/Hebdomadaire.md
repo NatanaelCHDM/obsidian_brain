@@ -23,6 +23,45 @@ Ara Canal
 ### Mardi 22 Décembre 2026
 
 
+Un onglet : EVALUATION
+Gérer les runs, une suite de questions et en sortir les métrics
+
+Onglets 
+- Sous-onglets
+
+Une alternative : graphana
+
+Les types de graphiques
+
+Faire le run, puis faire une retro-engireeing sur chaque page
+
+génère moi ces pages là à côté en ayant des données bidons, chaque onglet est une page, un fichier uniquement pour le visuel et un vichier avec le visuel
+
+Le générer sur Streamlit python, est-ce qu'il y aurai 
+Le générer en react 
+
+Faire un POC finit en 
+
+
+D'éviter de présenter trop global, en mode brutal
+
+
+Ecrans :
+- Chat RAG
+- Recherche vectorielle
+- Documents
+- Ingestion
+- Performances
+- Benchmark
+
+Impression écran des runs
+
+
+
+
+
+
+
 ### Lundi 21 Décembre 2026
 
 échanger avec Jason, vendredi aprem
