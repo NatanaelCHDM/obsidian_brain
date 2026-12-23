@@ -1,24 +1,14 @@
 
-
-
-
-# Documentation (Jackson)
-
-- [[walker chronicles - atlas introduction]]
-- [[walker chronicles - idées de d'inspirations]]
-- [[walker chronicles - présentation]]
-
-
-# JSP
+# Conception
 
 - [[freemaker - screen]]
 - [[freemaker - bdd description]]
 - [[freemaker - bdd dbdiagram]]
 - [[freemaker - stack Technique]]
+- [[freemaker - suivi]]
 
-# WCW-bdd
-[[Create_Tables]]
-[[Init_bdd]]
 
-# WCW-Conception
-[[freemaker - suivi]]
+# Direction artistique
+
+- [[logos Atlas]]
+

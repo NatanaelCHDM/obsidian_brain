@@ -1,0 +1,13 @@
+{
+  "listFilePattern": "_index {foldername}.md",
+  "excludedExtensions": [
+    "css",
+    "js",
+    "json",
+    "toml"
+  ],
+  "excludeListFileFromList": true,
+  "includedFolders": [],
+  "excludedFilenames": [],
+  "debug": false
+}

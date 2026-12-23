@@ -10,6 +10,3 @@ timeline
 ```
 
 
-
-[[atelier - continuum_ideas2]]
-[[atelier - continuum_ideas]]

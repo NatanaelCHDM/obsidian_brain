@@ -24,11 +24,11 @@
     "showTrail": false,
     "physics": {
       "repel": 112,
-      "linkDistance": 20,
-      "centering": 0.085,
-      "linkStrength": 0.6,
-      "velocityDecay": 0.45,
-      "elasticity": 0.35,
+      "linkDistance": 55,
+      "centering": 0.075,
+      "linkStrength": 0.8,
+      "velocityDecay": 0.35,
+      "elasticity": 0,
       "freeLayout": true,
       "disabled": false
     },
@@ -55,7 +55,7 @@
       "depthSource": "physics",
       "focal": 900
     },
-    "layoutRule": "links",
+    "layoutRule": "folders",
     "glowIntensity": 1,
     "folders": {
       "enabled": true,

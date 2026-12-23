@@ -19,6 +19,24 @@ Ara Canal
 
 ### Mercredi 23 Décembre 2026
 
+Effectue les changements suivants :
+
+Dans l'onglet chatRAG :
+
+- un sous-onglet dans chatRAG sur la barre latérale gauche, pour pouvoir faire des runs (c'est à dire insérer un fichier avec des questions sous un format prédéfini afin que que le chat réponde directement à toutes les questions
+    
+- d'ailleurs pour les stats de chaque question c'est trop encombrant, je voudrais que tu le rendes plus clair et moins intrusif
+
+Pour l'écran Benchmark :
+- revoie la partie jeu de questions de référence, je veux pouvoir inserer un jeu de questions sous la forme d'un fichier JSON, stocker plusieurs jeux de questions et selectionner celui que je préfère
+- je veux aussi pouvoir choisir le modèle d'embedding que je veux tester et comparer
+
+
+La page HTML c'était plutôt un artefact
+
+fetch le projet et connecter l'ia pour qu'il adapte le projet à la maquette
+demander en react
+
 
 ### Mardi 22 Décembre 2026
 

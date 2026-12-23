@@ -1,6 +1,5 @@
 
 
-Persona : [[Aleksander Greyson]]
 Date : 22-04-2026
 Tags : #philo #psyche
 

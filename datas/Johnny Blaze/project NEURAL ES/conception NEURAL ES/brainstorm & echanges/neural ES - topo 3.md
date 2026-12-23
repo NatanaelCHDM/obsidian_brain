@@ -4,7 +4,7 @@ Type: "Notes de réunion : demande de fonds"
 Date:
 Contexte: Ynov Toulouse Campus
 Status: to_clean
-Persona: "[[Johnny Blaze]]"
+Persona:
 tags:
 ---
 
